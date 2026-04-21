@@ -1,0 +1,2 @@
+Total products found: 5
+✅ All device details saved to amazon_devices.json

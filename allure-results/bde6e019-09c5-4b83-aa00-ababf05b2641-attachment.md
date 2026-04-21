@@ -1,0 +1,1832 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - navigation "Shortcuts menu" [ref=e3]:
+    - heading "Skip to" [level=2] [ref=e4]
+    - list "Skip to" [ref=e5]:
+      - listitem [ref=e6]:
+        - link "main content" [ref=e7] [cursor=pointer]:
+          - /url: "#skippedLink"
+          - text: Main content
+      - listitem [ref=e8]:
+        - link "Results" [ref=e9] [cursor=pointer]:
+          - /url: .s-asin a:has(h2)
+    - separator [ref=e10]
+    - heading "Keyboard shortcuts" [level=2] [ref=e11]
+    - list "Keyboard shortcuts" [ref=e12]:
+      - listitem [ref=e13]:
+        - link "Search, alt, forward slash" [ref=e14] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e15]:
+            - generic [ref=e16]: Search
+            - generic [ref=e17]:
+              - generic [ref=e18]: alt
+              - generic [ref=e19]: +
+              - generic [ref=e20]: /
+      - listitem [ref=e21]:
+        - link "Cart, shift, alt, c" [ref=e22] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e23]:
+            - generic [ref=e24]: Cart
+            - generic [ref=e25]:
+              - generic [ref=e26]: shift
+              - generic [ref=e27]: +
+              - generic [ref=e28]: alt
+              - generic [ref=e29]: +
+              - generic [ref=e30]: C
+      - listitem [ref=e31]:
+        - link "Home, shift, alt, h" [ref=e32] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e33]:
+            - generic [ref=e34]: Home
+            - generic [ref=e35]:
+              - generic [ref=e36]: shift
+              - generic [ref=e37]: +
+              - generic [ref=e38]: alt
+              - generic [ref=e39]: +
+              - generic [ref=e40]: H
+      - listitem [ref=e41]:
+        - link "Your orders, shift, alt, o" [ref=e42] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e43]:
+            - generic [ref=e44]: Orders
+            - generic [ref=e45]:
+              - generic [ref=e46]: shift
+              - generic [ref=e47]: +
+              - generic [ref=e48]: alt
+              - generic [ref=e49]: +
+              - generic [ref=e50]: O
+      - listitem [ref=e51]:
+        - button "Show/hide shortcuts, shift, alt, z" [ref=e52] [cursor=pointer]:
+          - generic [ref=e53]:
+            - generic [ref=e54]: Show/Hide shortcuts
+            - generic [ref=e55]:
+              - generic [ref=e56]: shift
+              - generic [ref=e57]: +
+              - generic [ref=e58]: alt
+              - generic [ref=e59]: +
+              - generic [ref=e60]: Z
+    - generic [ref=e66]: To move between items, use your keyboard's up or down arrows.
+  - banner [ref=e67]:
+    - navigation "Primary" [ref=e68]:
+      - generic [ref=e69]:
+        - generic [ref=e70]:
+          - link "Amazon.in" [ref=e72] [cursor=pointer]:
+            - /url: /ref=nav_logo
+            - generic: .in
+          - button "Delivering to Chennai 600001 Update location" [ref=e75] [cursor=pointer]:
+            - generic [ref=e77]:
+              - generic [ref=e78]: Delivering to Chennai 600001
+              - generic [ref=e79]: Update location
+        - search [ref=e82]:
+          - generic [ref=e85]:
+            - generic [ref=e87]: All
+            - combobox "Select the department you want to search in" [ref=e89] [cursor=pointer]:
+              - option "All Categories" [selected]
+              - option "Alexa Skills"
+              - option "Amazon Devices"
+              - option "Amazon Fashion"
+              - option "Amazon Fresh"
+              - option "Amazon Fresh Meat"
+              - option "Amazon Pharmacy"
+              - option "Appliances"
+              - option "Apps & Games"
+              - option "Audible Audiobooks"
+              - option "Baby"
+              - option "Beauty"
+              - option "Books"
+              - option "Car & Motorbike"
+              - option "Clothing & Accessories"
+              - option "Collectibles"
+              - option "Computers & Accessories"
+              - option "Deals"
+              - option "Electronics"
+              - option "Furniture"
+              - option "Garden & Outdoors"
+              - option "Gift Cards"
+              - option "Grocery & Gourmet Foods"
+              - option "Health & Personal Care"
+              - option "Home & Kitchen"
+              - option "Industrial & Scientific"
+              - option "Jewellery"
+              - option "Kindle Store"
+              - option "Luggage & Bags"
+              - option "Luxury Beauty"
+              - option "Movies & TV Shows"
+              - option "MP3 Music"
+              - option "Music"
+              - option "Musical Instruments"
+              - option "Office Products"
+              - option "Pet Supplies"
+              - option "Prime Video"
+              - option "Shoes & Handbags"
+              - option "Software"
+              - option "Sports, Fitness & Outdoors"
+              - option "Subscribe & Save"
+              - option "Tools & Home Improvement"
+              - option "Toys & Games"
+              - option "Under ₹500"
+              - option "Video Games"
+              - option "Watches"
+          - searchbox "Search Amazon.in" [ref=e92]: mobile smartphones under 30000
+          - generic "Go" [ref=e95] [cursor=pointer]:
+            - button "Go" [ref=e96]
+        - generic [ref=e98]:
+          - generic [ref=e99]:
+            - link "Choose a language for shopping in Amazon India. The current selection is English (EN)." [ref=e100] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang
+              - generic [ref=e103]:
+                - img "India" [ref=e104]
+                - generic [ref=e105]: EN
+            - button "Expand to Change Language or Country" [ref=e106] [cursor=pointer]
+          - generic [ref=e107]:
+            - link "Hello, sign in Account & Lists" [ref=e108] [cursor=pointer]:
+              - /url: https://www.amazon.in/ap/signin?openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fs%3Fk%3Dmobile%2Bsmartphones%2Bunder%2B30000%26rh%3Dn%253A22736673031%252Cp_123%253A46655%26s%3Ddate-desc-rank%26dc%26ds%3Dv1%253AeGocwPm423i4mTf8e5X569mn9OX2sjVgLXNka0oPUd8%26qid%3D1775302076%26rnid%3D91049095031%26ref%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=inflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+              - generic [ref=e110]: Hello, sign in
+              - generic [ref=e111]: Account & Lists
+            - button "Expand Account and Lists" [ref=e112] [cursor=pointer]
+          - link "Returns & Orders" [ref=e113] [cursor=pointer]:
+            - /url: /gp/css/order-history?ref_=nav_orders_first
+            - generic [ref=e114]: Returns
+            - generic [ref=e115]: "& Orders"
+          - link "0 items in cart" [ref=e116] [cursor=pointer]:
+            - /url: /gp/cart/view.html?ref_=nav_cart
+            - generic [ref=e118]: "0"
+            - generic [ref=e121]: Cart
+      - generic [ref=e122]:
+        - button "Open All Categories Menu" [ref=e124] [cursor=pointer]:
+          - generic [ref=e126]: All
+        - list [ref=e130]:
+          - listitem [ref=e131]:
+            - generic [ref=e132]:
+              - link "Fresh" [ref=e133] [cursor=pointer]:
+                - /url: /fresh?ref_=nav_cs_grocery
+              - button "Fresh Details" [ref=e134] [cursor=pointer]
+          - listitem [ref=e135]:
+            - link "MX Player" [ref=e137] [cursor=pointer]:
+              - /url: /minitv?ref_=nav_avod_desktop_topnav
+          - listitem [ref=e138]:
+            - link "Sell" [ref=e140] [cursor=pointer]:
+              - /url: /b/32702023031?node=32702023031&ld=AZINSOANavDesktop_T3&ref_=nav_cs_sell_T3
+          - listitem [ref=e141]:
+            - link "Bestsellers" [ref=e143] [cursor=pointer]:
+              - /url: /gp/bestsellers/?ref_=nav_cs_bestsellers
+          - listitem [ref=e144]:
+            - link "Mobiles" [ref=e146] [cursor=pointer]:
+              - /url: /mobile-phones/b/?ie=UTF8&node=1389401031&ref_=nav_cs_mobiles
+          - listitem [ref=e147]:
+            - link "Today's Deals" [ref=e149] [cursor=pointer]:
+              - /url: /deals?ref_=nav_cs_gb
+          - listitem [ref=e150]:
+            - link "Customer Service" [ref=e152] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=nav_cs_help
+          - listitem [ref=e153]:
+            - link "New Releases" [ref=e155] [cursor=pointer]:
+              - /url: /gp/new-releases/?ref_=nav_cs_newreleases
+          - listitem [ref=e156]:
+            - generic [ref=e157]:
+              - link "Prime" [ref=e158] [cursor=pointer]:
+                - /url: /prime?ref_=nav_cs_primelink_nonmember
+              - button "Prime Details" [ref=e159] [cursor=pointer]
+          - listitem [ref=e160]:
+            - link "Fashion" [ref=e162] [cursor=pointer]:
+              - /url: /gp/browse.html?node=6648217031&ref_=nav_cs_fashion
+          - listitem [ref=e163]:
+            - link "Electronics" [ref=e165] [cursor=pointer]:
+              - /url: /electronics/b/?ie=UTF8&node=976419031&ref_=nav_cs_electronics
+          - listitem [ref=e166]:
+            - link "Amazon Pay" [ref=e168] [cursor=pointer]:
+              - /url: /gp/sva/dashboard?ref_=nav_cs_apay
+          - listitem [ref=e169]:
+            - link "Home & Kitchen" [ref=e171] [cursor=pointer]:
+              - /url: /Home-Kitchen/b/?ie=UTF8&node=976442031&ref_=nav_cs_home
+          - listitem [ref=e172]:
+            - link "Computers" [ref=e174] [cursor=pointer]:
+              - /url: /computers-and-accessories/b/?ie=UTF8&node=976392031&ref_=nav_cs_pc
+          - listitem [ref=e175]:
+            - link "Books" [ref=e177] [cursor=pointer]:
+              - /url: /Books/b/?ie=UTF8&node=976389031&ref_=nav_cs_books
+          - listitem [ref=e178]:
+            - link "Toys & Games" [ref=e180] [cursor=pointer]:
+              - /url: /Toys-Games/b/?ie=UTF8&node=1350380031&ref_=nav_cs_toys
+          - listitem [ref=e181]:
+            - link "Gift Cards" [ref=e183] [cursor=pointer]:
+              - /url: /gift-card-store/b/?ie=UTF8&node=3704982031&ref_=nav_cs_gc
+          - listitem [ref=e184]:
+            - link "Beauty & Personal Care" [ref=e186] [cursor=pointer]:
+              - /url: /beauty/b/?ie=UTF8&node=1355016031&ref_=nav_cs_beauty
+          - listitem [ref=e187]:
+            - link "Car & Motorbike" [ref=e189] [cursor=pointer]:
+              - /url: /Car-Motorbike-Store/b/?ie=UTF8&node=4772060031&ref_=nav_cs_automotive
+          - listitem [ref=e190]:
+            - link "Home Improvement" [ref=e192] [cursor=pointer]:
+              - /url: /Home-Improvement/b/?ie=UTF8&node=4286640031&ref_=nav_cs_hi
+          - listitem [ref=e193]:
+            - link "Custom Products" [ref=e195] [cursor=pointer]:
+              - /url: /Amazon-Custom/b/?ie=UTF8&node=32615889031&ref_=nav_cs_custom
+          - listitem [ref=e196]:
+            - link "Sports, Fitness & Outdoors" [ref=e198] [cursor=pointer]:
+              - /url: /Sports/b/?ie=UTF8&node=1984443031&ref_=nav_cs_sports
+          - listitem [ref=e199]:
+            - link "Grocery & Gourmet Foods" [ref=e201] [cursor=pointer]:
+              - /url: /Gourmet-Specialty-Foods/b/?ie=UTF8&node=2454178031&ref_=nav_cs_grocery
+          - listitem [ref=e202]:
+            - link "Health, Household & Personal Care" [ref=e204] [cursor=pointer]:
+              - /url: /health-and-personal-care/b/?ie=UTF8&node=1350384031&ref_=nav_cs_hpc
+          - listitem [ref=e205]:
+            - link "Video Games" [ref=e207] [cursor=pointer]:
+              - /url: /video-games/b/?ie=UTF8&node=976460031&ref_=nav_cs_video_games
+          - listitem [ref=e208]:
+            - link "Pet Supplies" [ref=e210] [cursor=pointer]:
+              - /url: /Pet-Supplies/b/?ie=UTF8&node=2454181031&ref_=nav_cs_pets
+          - listitem [ref=e211]:
+            - link "Baby" [ref=e213] [cursor=pointer]:
+              - /url: /Baby/b/?ie=UTF8&node=1571274031&ref_=nav_cs_baby
+          - listitem [ref=e214]:
+            - link "Subscribe & Save" [ref=e216] [cursor=pointer]:
+              - /url: /auto-deliveries/landing?ref_=nav_cs_sns
+          - listitem [ref=e217]:
+            - link "AmazonBasics" [ref=e219] [cursor=pointer]:
+              - /url: /b/?node=6637738031&ref_=nav_cs_amazonbasics
+          - listitem [ref=e220]:
+            - link "Audible" [ref=e222] [cursor=pointer]:
+              - /url: /Audible-Books-and-Originals/b/?ie=UTF8&node=17941593031&ref_=nav_cs_audible
+          - listitem [ref=e223]:
+            - link "Kindle eBooks" [ref=e225] [cursor=pointer]:
+              - /url: /Kindle-eBooks/b/?ie=UTF8&node=1634753031&ref_=nav_cs_kindle_books
+          - listitem [ref=e226]:
+            - link "Flights" [ref=e228] [cursor=pointer]:
+              - /url: /flights?ref_=nav_cs_apay_desktop_topnav_flights
+      - dialog [ref=e231]
+  - generic [ref=e233]:
+    - 'heading "1-16 of 44 results for \"mobile smartphones under 30000\" Sort by: Newest Arrivals" [level=1] [ref=e236]':
+      - generic [ref=e237]:
+        - heading "1-16 of 44 results for \"mobile smartphones under 30000\"" [level=2] [ref=e242]
+        - generic [ref=e247]:
+          - generic [ref=e248]: "Sort by:"
+          - combobox "Sort by:" [ref=e249]:
+            - option "Featured"
+            - 'option "Price: Low to High"'
+            - 'option "Price: High to Low"'
+            - option "Avg. Customer Review"
+            - option "Newest Arrivals" [selected]
+            - option "Best Sellers"
+          - generic [ref=e252] [cursor=pointer]: Sort by:Newest Arrivals
+    - generic [ref=e254]:
+      - generic [ref=e256]:
+        - generic [ref=e258]:
+          - generic [ref=e260]:
+            - generic [ref=e263]:
+              - heading "Results" [level=2] [ref=e264]
+              - generic [ref=e265]: Check each product page for other buying options.
+            - generic:
+              - list:
+                - listitem [ref=e266]:
+                  - generic [ref=e272]:
+                    - link [ref=e278] [cursor=pointer]:
+                      - /url: /Samsung-Storage-Smoothest-Refresh-Upgrades/dp/B0GN24SV22/ref=sr_1_1?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-1
+                      - img [ref=e280]
+                    - generic [ref=e283]:
+                      - link "Samsung Galaxy M17e 5G Mobile (Blitz Blue, 4GB RAM, 128GB Storage) | Smoothest 120 Hz Refresh Rate| Monster 6000 mAh Battery | IP54 | 6 Gen OS Upgrades | AI | Gemini Live | Without Charger" [ref=e285] [cursor=pointer]:
+                        - /url: /Samsung-Storage-Smoothest-Refresh-Upgrades/dp/B0GN24SV22/ref=sr_1_1?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-1
+                        - heading "Samsung Galaxy M17e 5G Mobile (Blitz Blue, 4GB RAM, 128GB Storage) | Smoothest 120 Hz Refresh Rate| Monster 6000 mAh Battery | IP54 | 6 Gen OS Upgrades | AI | Gemini Live | Without Charger" [level=2] [ref=e286]
+                      - generic [ref=e289]:
+                        - generic [ref=e290]:
+                          - generic [ref=e292]:
+                            - generic [ref=e293]: Price, product page
+                            - 'link "₹13,999 M.R.P: ₹16,999 M.R.P: ₹16,999" [ref=e294] [cursor=pointer]':
+                              - /url: /Samsung-Storage-Smoothest-Refresh-Upgrades/dp/B0GN24SV22/ref=sr_1_1?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-1
+                              - generic [ref=e295]:
+                                - generic [ref=e296]: ₹13,999
+                                - generic [ref=e297]: ₹13,999
+                              - generic [ref=e298]: "M.R.P: ₹16,999"
+                              - generic [ref=e299]:
+                                - text: "M.R.P:"
+                                - generic [ref=e300]:
+                                  - generic [ref=e301]: ₹16,999
+                                  - text: ₹16,999
+                            - text: (18% off)
+                          - generic [ref=e305]:
+                            - generic [ref=e306]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e307]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e310]:
+                          - generic [ref=e312]: FREE delivery Mon, 6 Apr
+                          - generic [ref=e314]: Or fastest delivery Tomorrow, 5 Apr
+                        - button "Add to cart" [ref=e328] [cursor=pointer]
+                - listitem [ref=e331]:
+                  - generic [ref=e337]:
+                    - link [ref=e343] [cursor=pointer]:
+                      - /url: /Samsung-Galaxy-Violet-Storage-_Other/dp/B0GHWY97JY/ref=sr_1_2?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-2
+                      - img [ref=e345]
+                    - generic [ref=e348]:
+                      - link "Samsung Galaxy A07 5G (Light Violet, 6GB RAM, 128GB Storage)_Other Offers" [ref=e350] [cursor=pointer]:
+                        - /url: /Samsung-Galaxy-Violet-Storage-_Other/dp/B0GHWY97JY/ref=sr_1_2?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-2
+                        - heading "Samsung Galaxy A07 5G (Light Violet, 6GB RAM, 128GB Storage)_Other Offers" [level=2] [ref=e351]
+                      - generic [ref=e354]:
+                        - generic [ref=e355]:
+                          - generic [ref=e357]:
+                            - generic [ref=e358]: Price, product page
+                            - 'link "₹15,900 M.R.P: ₹21,499 M.R.P: ₹21,499" [ref=e359] [cursor=pointer]':
+                              - /url: /Samsung-Galaxy-Violet-Storage-_Other/dp/B0GHWY97JY/ref=sr_1_2?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-2
+                              - generic [ref=e360]:
+                                - generic [ref=e361]: ₹15,900
+                                - generic [ref=e362]: ₹15,900
+                              - generic [ref=e363]: "M.R.P: ₹21,499"
+                              - generic [ref=e364]:
+                                - text: "M.R.P:"
+                                - generic [ref=e365]:
+                                  - generic [ref=e366]: ₹21,499
+                                  - text: ₹21,499
+                            - text: (26% off)
+                          - generic [ref=e370]:
+                            - generic [ref=e371]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e372]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e377]: FREE delivery Wed, 8 Apr
+                        - button "Add to cart" [ref=e391] [cursor=pointer]
+                - listitem [ref=e394]:
+                  - generic [ref=e400]:
+                    - link [ref=e406] [cursor=pointer]:
+                      - /url: /Samsung-Galaxy-Storage-_Other-Offers/dp/B0GHX235YY/ref=sr_1_3?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-3
+                      - img [ref=e408]
+                    - generic [ref=e411]:
+                      - link "Samsung Galaxy A07 5G (Light Green, 6GB RAM, 128GB Storage)_Other Offers" [ref=e413] [cursor=pointer]:
+                        - /url: /Samsung-Galaxy-Storage-_Other-Offers/dp/B0GHX235YY/ref=sr_1_3?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-3
+                        - heading "Samsung Galaxy A07 5G (Light Green, 6GB RAM, 128GB Storage)_Other Offers" [level=2] [ref=e414]
+                      - generic [ref=e417]:
+                        - generic [ref=e418]:
+                          - generic [ref=e420]:
+                            - generic [ref=e421]: Price, product page
+                            - 'link "₹16,300 M.R.P: ₹21,499 M.R.P: ₹21,499" [ref=e422] [cursor=pointer]':
+                              - /url: /Samsung-Galaxy-Storage-_Other-Offers/dp/B0GHX235YY/ref=sr_1_3?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-3
+                              - generic [ref=e423]:
+                                - generic [ref=e424]: ₹16,300
+                                - generic [ref=e425]: ₹16,300
+                              - generic [ref=e426]: "M.R.P: ₹21,499"
+                              - generic [ref=e427]:
+                                - text: "M.R.P:"
+                                - generic [ref=e428]:
+                                  - generic [ref=e429]: ₹21,499
+                                  - text: ₹21,499
+                            - text: (24% off)
+                          - generic [ref=e433]:
+                            - generic [ref=e434]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e435]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e440]: FREE delivery Wed, 8 Apr
+                        - button "Add to cart" [ref=e454] [cursor=pointer]
+                - listitem [ref=e457]:
+                  - generic [ref=e463]:
+                    - link [ref=e469] [cursor=pointer]:
+                      - /url: /Samsung-Galaxy-Storage-_Other-Offers/dp/B0GHWQWQJT/ref=sr_1_4?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-4
+                      - img [ref=e471]
+                    - generic [ref=e474]:
+                      - link "Samsung Galaxy A07 5G (Black, 4GB RAM, 128GB Storage)_Other Offers" [ref=e476] [cursor=pointer]:
+                        - /url: /Samsung-Galaxy-Storage-_Other-Offers/dp/B0GHWQWQJT/ref=sr_1_4?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-4
+                        - heading "Samsung Galaxy A07 5G (Black, 4GB RAM, 128GB Storage)_Other Offers" [level=2] [ref=e477]
+                      - generic [ref=e479]:
+                        - text: "2.0"
+                        - button "2.0 out of 5 stars, rating details" [ref=e481] [cursor=pointer]:
+                          - generic [ref=e483]: 2.0 out of 5 stars
+                        - link "1 ratings" [ref=e485] [cursor=pointer]:
+                          - /url: /Samsung-Galaxy-Storage-_Other-Offers/dp/B0GHWQWQJT/ref=sr_1_4?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-4#customerReviews
+                          - text: (1)
+                      - generic [ref=e488]:
+                        - generic [ref=e489]:
+                          - generic [ref=e491]:
+                            - generic [ref=e492]: Price, product page
+                            - 'link "₹12,988 M.R.P: ₹18,999 M.R.P: ₹18,999" [ref=e493] [cursor=pointer]':
+                              - /url: /Samsung-Galaxy-Storage-_Other-Offers/dp/B0GHWQWQJT/ref=sr_1_4?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-4
+                              - generic [ref=e494]:
+                                - generic [ref=e495]: ₹12,988
+                                - generic [ref=e496]: ₹12,988
+                              - generic [ref=e497]: "M.R.P: ₹18,999"
+                              - generic [ref=e498]:
+                                - text: "M.R.P:"
+                                - generic [ref=e499]:
+                                  - generic [ref=e500]: ₹18,999
+                                  - text: ₹18,999
+                            - text: (32% off)
+                          - generic [ref=e504]:
+                            - generic [ref=e505]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e506]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e509]:
+                          - generic [ref=e511]: FREE delivery Mon, 6 Apr
+                          - generic [ref=e513]: Or fastest delivery Tomorrow, 5 Apr
+                        - button "Add to cart" [ref=e527] [cursor=pointer]
+                - listitem [ref=e530]:
+                  - generic [ref=e536]:
+                    - link [ref=e542] [cursor=pointer]:
+                      - /url: /Samsung-Galaxy-Storage-_Other-Offers/dp/B0GHX6TCMM/ref=sr_1_5?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-5
+                      - img [ref=e544]
+                    - generic [ref=e547]:
+                      - link "Samsung Galaxy A07 5G (Light Green, 4GB RAM, 128GB Storage)_Other Offers" [ref=e549] [cursor=pointer]:
+                        - /url: /Samsung-Galaxy-Storage-_Other-Offers/dp/B0GHX6TCMM/ref=sr_1_5?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-5
+                        - heading "Samsung Galaxy A07 5G (Light Green, 4GB RAM, 128GB Storage)_Other Offers" [level=2] [ref=e550]
+                      - generic [ref=e553]:
+                        - generic [ref=e554]:
+                          - generic [ref=e556]:
+                            - generic [ref=e557]: Price, product page
+                            - 'link "₹13,195 M.R.P: ₹18,999 M.R.P: ₹18,999" [ref=e558] [cursor=pointer]':
+                              - /url: /Samsung-Galaxy-Storage-_Other-Offers/dp/B0GHX6TCMM/ref=sr_1_5?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-5
+                              - generic [ref=e559]:
+                                - generic [ref=e560]: ₹13,195
+                                - generic [ref=e561]: ₹13,195
+                              - generic [ref=e562]: "M.R.P: ₹18,999"
+                              - generic [ref=e563]:
+                                - text: "M.R.P:"
+                                - generic [ref=e564]:
+                                  - generic [ref=e565]: ₹18,999
+                                  - text: ₹18,999
+                            - text: (31% off)
+                          - generic [ref=e569]:
+                            - generic [ref=e570]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e571]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e574]:
+                          - generic [ref=e576]: FREE delivery Tue, 7 Apr
+                          - generic [ref=e578]: Or fastest delivery Mon, 6 Apr
+                        - button "Add to cart" [ref=e592] [cursor=pointer]
+                - listitem [ref=e595]:
+                  - generic [ref=e601]:
+                    - link [ref=e607] [cursor=pointer]:
+                      - /url: /Samsung-Galaxy-Violet-Storage-_Other/dp/B0GHWH9KZY/ref=sr_1_6?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-6
+                      - img [ref=e609]
+                    - generic [ref=e612]:
+                      - link "Samsung Galaxy A07 5G (Light Violet, 4GB RAM, 128GB Storage)_Other Offers" [ref=e614] [cursor=pointer]:
+                        - /url: /Samsung-Galaxy-Violet-Storage-_Other/dp/B0GHWH9KZY/ref=sr_1_6?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-6
+                        - heading "Samsung Galaxy A07 5G (Light Violet, 4GB RAM, 128GB Storage)_Other Offers" [level=2] [ref=e615]
+                      - generic [ref=e618]:
+                        - generic [ref=e619]:
+                          - generic [ref=e621]:
+                            - generic [ref=e622]: Price, product page
+                            - 'link "₹12,975 M.R.P: ₹18,999 M.R.P: ₹18,999" [ref=e623] [cursor=pointer]':
+                              - /url: /Samsung-Galaxy-Violet-Storage-_Other/dp/B0GHWH9KZY/ref=sr_1_6?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-6
+                              - generic [ref=e624]:
+                                - generic [ref=e625]: ₹12,975
+                                - generic [ref=e626]: ₹12,975
+                              - generic [ref=e627]: "M.R.P: ₹18,999"
+                              - generic [ref=e628]:
+                                - text: "M.R.P:"
+                                - generic [ref=e629]:
+                                  - generic [ref=e630]: ₹18,999
+                                  - text: ₹18,999
+                            - text: (32% off)
+                          - generic [ref=e634]:
+                            - generic [ref=e635]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e636]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e639]:
+                          - generic [ref=e641]: FREE delivery Mon, 6 Apr
+                          - generic [ref=e643]: Or fastest delivery Tomorrow, 5 Apr
+                        - button "Add to cart" [ref=e657] [cursor=pointer]
+                - listitem [ref=e660]:
+                  - generic [ref=e666]:
+                    - link [ref=e672] [cursor=pointer]:
+                      - /url: /Samsung-Galaxy-Storage-_Other-Offers/dp/B0GHXHF54J/ref=sr_1_7?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-7
+                      - img [ref=e674]
+                    - generic [ref=e677]:
+                      - link "Samsung Galaxy A07 5G (Black, 6GB RAM, 128GB Storage)_Other Offers" [ref=e679] [cursor=pointer]:
+                        - /url: /Samsung-Galaxy-Storage-_Other-Offers/dp/B0GHXHF54J/ref=sr_1_7?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-7
+                        - heading "Samsung Galaxy A07 5G (Black, 6GB RAM, 128GB Storage)_Other Offers" [level=2] [ref=e680]
+                      - generic [ref=e682]:
+                        - text: "1.0"
+                        - button "1.0 out of 5 stars, rating details" [ref=e684] [cursor=pointer]:
+                          - generic [ref=e686]: 1.0 out of 5 stars
+                        - link "1 ratings" [ref=e688] [cursor=pointer]:
+                          - /url: /Samsung-Galaxy-Storage-_Other-Offers/dp/B0GHXHF54J/ref=sr_1_7?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-7#customerReviews
+                          - text: (1)
+                      - generic [ref=e691]:
+                        - generic [ref=e692]:
+                          - generic [ref=e694]:
+                            - generic [ref=e695]: Price, product page
+                            - 'link "₹15,990 M.R.P: ₹21,499 M.R.P: ₹21,499" [ref=e696] [cursor=pointer]':
+                              - /url: /Samsung-Galaxy-Storage-_Other-Offers/dp/B0GHXHF54J/ref=sr_1_7?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-7
+                              - generic [ref=e697]:
+                                - generic [ref=e698]: ₹15,990
+                                - generic [ref=e699]: ₹15,990
+                              - generic [ref=e700]: "M.R.P: ₹21,499"
+                              - generic [ref=e701]:
+                                - text: "M.R.P:"
+                                - generic [ref=e702]:
+                                  - generic [ref=e703]: ₹21,499
+                                  - text: ₹21,499
+                            - text: (26% off)
+                          - generic [ref=e707]:
+                            - generic [ref=e708]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e709]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e714]: FREE delivery Wed, 8 Apr
+                        - button "Add to cart" [ref=e728] [cursor=pointer]
+                - listitem [ref=e731]:
+                  - generic [ref=e737]:
+                    - link [ref=e743] [cursor=pointer]:
+                      - /url: /Samsung-Limelight-Battery-Dimensity-Processor/dp/B0GPCP7ZSM/ref=sr_1_8?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-8
+                      - img [ref=e745]
+                    - generic [ref=e748]:
+                      - link "Samsung Galaxy F70e 5G (Limelight Green, 128 GB) (4 GB RAM) | 6000 mAh Battery | Dimensity 6300 | Octa Core Processor | 6.74\" PLS LCD Display" [ref=e750] [cursor=pointer]:
+                        - /url: /Samsung-Limelight-Battery-Dimensity-Processor/dp/B0GPCP7ZSM/ref=sr_1_8?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-8
+                        - heading "Samsung Galaxy F70e 5G (Limelight Green, 128 GB) (4 GB RAM) | 6000 mAh Battery | Dimensity 6300 | Octa Core Processor | 6.74\" PLS LCD Display" [level=2] [ref=e751]
+                      - generic [ref=e753]:
+                        - text: "3.9"
+                        - button "3.9 out of 5 stars, rating details" [ref=e755] [cursor=pointer]:
+                          - generic [ref=e757]: 3.9 out of 5 stars
+                        - link "4 ratings" [ref=e759] [cursor=pointer]:
+                          - /url: /Samsung-Limelight-Battery-Dimensity-Processor/dp/B0GPCP7ZSM/ref=sr_1_8?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-8#customerReviews
+                          - text: (4)
+                      - generic [ref=e762]:
+                        - generic [ref=e763]:
+                          - generic [ref=e765]:
+                            - generic [ref=e766]: Price, product page
+                            - 'link "₹13,499 M.R.P: ₹16,999 M.R.P: ₹16,999" [ref=e767] [cursor=pointer]':
+                              - /url: /Samsung-Limelight-Battery-Dimensity-Processor/dp/B0GPCP7ZSM/ref=sr_1_8?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-8
+                              - generic [ref=e768]:
+                                - generic [ref=e769]: ₹13,499
+                                - generic [ref=e770]: ₹13,499
+                              - generic [ref=e771]: "M.R.P: ₹16,999"
+                              - generic [ref=e772]:
+                                - text: "M.R.P:"
+                                - generic [ref=e773]:
+                                  - generic [ref=e774]: ₹16,999
+                                  - text: ₹16,999
+                            - text: (21% off)
+                          - generic [ref=e778]:
+                            - generic [ref=e779]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e780]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e785]: FREE delivery Thu, 9 Apr
+                        - button "Add to cart" [ref=e799] [cursor=pointer]
+                        - group "colours available" [ref=e801]:
+                          - list [ref=e802]:
+                            - generic [ref=e803]:
+                              - listitem:
+                                - link "Limelight Green":
+                                  - /url: /Samsung-Limelight-Battery-Dimensity-Processor/dp/B0GPCP7ZSM/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-8
+                            - generic [ref=e806]:
+                              - listitem:
+                                - link "Spotlight Blue":
+                                  - /url: /Samsung-Limelight-Battery-Dimensity-Processor/dp/B0GNZSK9HJ/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-8
+                - listitem [ref=e811]:
+                  - generic [ref=e817]:
+                    - link [ref=e823] [cursor=pointer]:
+                      - /url: /Samsung-Galaxy-Storage-Corning-Gorilla/dp/B0FW3RP8YJ/ref=sr_1_9?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-9
+                      - img [ref=e825]
+                    - generic [ref=e828]:
+                      - link "Samsung Galaxy A17 5G (Blue, 6GB RAM, 128GB Storage) | 50 MP No Shake Camera | Gemini Live | Circle to Search | Super AMOLED | Corning Gorilla Glass Victus | 7.5mm Sleek | AI" [ref=e830] [cursor=pointer]:
+                        - /url: /Samsung-Galaxy-Storage-Corning-Gorilla/dp/B0FW3RP8YJ/ref=sr_1_9?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-9
+                        - heading "Samsung Galaxy A17 5G (Blue, 6GB RAM, 128GB Storage) | 50 MP No Shake Camera | Gemini Live | Circle to Search | Super AMOLED | Corning Gorilla Glass Victus | 7.5mm Sleek | AI" [level=2] [ref=e831]
+                      - generic [ref=e832]:
+                        - generic [ref=e833]:
+                          - text: "4.2"
+                          - button "4.2 out of 5 stars, rating details" [ref=e835] [cursor=pointer]:
+                            - generic [ref=e837]: 4.2 out of 5 stars
+                          - link "31 ratings" [ref=e839] [cursor=pointer]:
+                            - /url: /Samsung-Galaxy-Storage-Corning-Gorilla/dp/B0FW3RP8YJ/ref=sr_1_9?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-9#customerReviews
+                            - text: (31)
+                        - generic [ref=e840]: 50+ bought in past month
+                      - generic [ref=e843]:
+                        - generic [ref=e844]:
+                          - generic [ref=e846]:
+                            - generic [ref=e847]: Price, product page
+                            - 'link "₹19,499 M.R.P: ₹22,999 M.R.P: ₹22,999" [ref=e848] [cursor=pointer]':
+                              - /url: /Samsung-Galaxy-Storage-Corning-Gorilla/dp/B0FW3RP8YJ/ref=sr_1_9?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-9
+                              - generic [ref=e849]:
+                                - generic [ref=e850]: ₹19,499
+                                - generic [ref=e851]: ₹19,499
+                              - generic [ref=e852]: "M.R.P: ₹22,999"
+                              - generic [ref=e853]:
+                                - text: "M.R.P:"
+                                - generic [ref=e854]:
+                                  - generic [ref=e855]: ₹22,999
+                                  - text: ₹22,999
+                            - text: (15% off)
+                          - generic [ref=e859]:
+                            - generic [ref=e860]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e861]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e864]:
+                          - generic [ref=e866]: FREE delivery Mon, 6 Apr
+                          - generic [ref=e868]: Or fastest delivery Tomorrow, 5 Apr
+                        - button "Add to cart" [ref=e882] [cursor=pointer]
+                        - group "colours available" [ref=e884]:
+                          - list [ref=e885]:
+                            - generic [ref=e886]:
+                              - listitem:
+                                - link "Blue":
+                                  - /url: /Samsung-Galaxy-Storage-Corning-Gorilla/dp/B0FW3RP8YJ/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-9
+                            - generic [ref=e889]:
+                              - listitem:
+                                - link "Black":
+                                  - /url: /Samsung-Galaxy-Storage-Corning-Gorilla/dp/B0FW3ZSQTD/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-9
+                            - generic [ref=e892]:
+                              - listitem:
+                                - link "Gray":
+                                  - /url: /Samsung-Galaxy-Storage-Corning-Gorilla/dp/B0FW3VJB1P/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-9
+                - listitem [ref=e897]:
+                  - generic [ref=e903]:
+                    - link [ref=e909] [cursor=pointer]:
+                      - /url: /Samsung-Smartphone-Storage-Refresh-Upgrades/dp/B0GHWXJYJX/ref=sr_1_10?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-10
+                      - img [ref=e911]
+                    - generic [ref=e914]:
+                      - link "Samsung Galaxy A07 5G Smartphone (Light Green, 6GB RAM, 128GB Storage) | 120Hz Refresh Rate | Massive 6000mAh Battery | 50MP True Dual Camera | 6 Gen OS Upgrades | Knox Vault" [ref=e916] [cursor=pointer]:
+                        - /url: /Samsung-Smartphone-Storage-Refresh-Upgrades/dp/B0GHWXJYJX/ref=sr_1_10?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-10
+                        - heading "Samsung Galaxy A07 5G Smartphone (Light Green, 6GB RAM, 128GB Storage) | 120Hz Refresh Rate | Massive 6000mAh Battery | 50MP True Dual Camera | 6 Gen OS Upgrades | Knox Vault" [level=2] [ref=e917]
+                      - generic [ref=e919]:
+                        - text: "4.0"
+                        - button "4.0 out of 5 stars, rating details" [ref=e921] [cursor=pointer]:
+                          - generic [ref=e923]: 4.0 out of 5 stars
+                        - link "18 ratings" [ref=e925] [cursor=pointer]:
+                          - /url: /Samsung-Smartphone-Storage-Refresh-Upgrades/dp/B0GHWXJYJX/ref=sr_1_10?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-10#customerReviews
+                          - text: (18)
+                      - generic [ref=e928]:
+                        - generic [ref=e929]:
+                          - generic [ref=e931]:
+                            - generic [ref=e932]: Price, product page
+                            - 'link "₹16,379 M.R.P: ₹21,499 M.R.P: ₹21,499" [ref=e933] [cursor=pointer]':
+                              - /url: /Samsung-Smartphone-Storage-Refresh-Upgrades/dp/B0GHWXJYJX/ref=sr_1_10?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-10
+                              - generic [ref=e934]:
+                                - generic [ref=e935]: ₹16,379
+                                - generic [ref=e936]: ₹16,379
+                              - generic [ref=e937]: "M.R.P: ₹21,499"
+                              - generic [ref=e938]:
+                                - text: "M.R.P:"
+                                - generic [ref=e939]:
+                                  - generic [ref=e940]: ₹21,499
+                                  - text: ₹21,499
+                            - text: (24% off)
+                          - generic [ref=e944]:
+                            - generic [ref=e945]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e946]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e949]:
+                          - generic [ref=e951]: FREE delivery Mon, 6 Apr
+                          - generic [ref=e953]: Or fastest delivery Tomorrow, 5 Apr
+                        - button "Add to cart" [ref=e967] [cursor=pointer]
+                        - group "colours available" [ref=e969]:
+                          - list [ref=e970]:
+                            - generic [ref=e971]:
+                              - listitem:
+                                - link "Light Green":
+                                  - /url: /Samsung-Smartphone-Storage-Refresh-Upgrades/dp/B0GHWXJYJX/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-10
+                            - generic [ref=e974]:
+                              - listitem:
+                                - link "Black":
+                                  - /url: /Samsung-Smartphone-Storage-Refresh-Upgrades/dp/B0GHX9W5HW/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-10
+                            - generic [ref=e977]:
+                              - listitem:
+                                - link "Light Violet":
+                                  - /url: /Samsung-Smartphone-Storage-Refresh-Upgrades/dp/B0GHWSHPP7/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-10
+                - listitem [ref=e982]:
+                  - generic [ref=e988]:
+                    - link [ref=e994] [cursor=pointer]:
+                      - /url: /Samsung-Galaxy-Storage-Corning-Gorilla/dp/B0GJDT619D/ref=sr_1_11?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-11
+                      - img [ref=e996]
+                    - generic [ref=e999]:
+                      - link "Samsung Galaxy A17 5G (Gray, 6GB RAM, 128GB Storage) | 50 MP No Shake Camera | Gemini Live | Circle to Search | Super AMOLED | Corning Gorilla Glass Victus | 7.5mm Sleek | AI" [ref=e1001] [cursor=pointer]:
+                        - /url: /Samsung-Galaxy-Storage-Corning-Gorilla/dp/B0GJDT619D/ref=sr_1_11?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-11
+                        - heading "Samsung Galaxy A17 5G (Gray, 6GB RAM, 128GB Storage) | 50 MP No Shake Camera | Gemini Live | Circle to Search | Super AMOLED | Corning Gorilla Glass Victus | 7.5mm Sleek | AI" [level=2] [ref=e1002]
+                      - generic [ref=e1003]:
+                        - generic [ref=e1004]:
+                          - text: "4.6"
+                          - button "4.6 out of 5 stars, rating details" [ref=e1006] [cursor=pointer]:
+                            - generic [ref=e1008]: 4.6 out of 5 stars
+                          - link "2 ratings" [ref=e1010] [cursor=pointer]:
+                            - /url: /Samsung-Galaxy-Storage-Corning-Gorilla/dp/B0GJDT619D/ref=sr_1_11?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-11#customerReviews
+                            - text: (2)
+                        - generic [ref=e1011]: 50+ bought in past month
+                      - generic [ref=e1014]:
+                        - generic [ref=e1015]:
+                          - generic [ref=e1017]:
+                            - generic [ref=e1018]: Price, product page
+                            - 'link "₹18,999 M.R.P: ₹22,999 M.R.P: ₹22,999" [ref=e1019] [cursor=pointer]':
+                              - /url: /Samsung-Galaxy-Storage-Corning-Gorilla/dp/B0GJDT619D/ref=sr_1_11?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-11
+                              - generic [ref=e1020]:
+                                - generic [ref=e1021]: ₹18,999
+                                - generic [ref=e1022]: ₹18,999
+                              - generic [ref=e1023]: "M.R.P: ₹22,999"
+                              - generic [ref=e1024]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1025]:
+                                  - generic [ref=e1026]: ₹22,999
+                                  - text: ₹22,999
+                            - text: (17% off)
+                          - generic [ref=e1030]:
+                            - generic [ref=e1031]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1032]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1033]:
+                          - generic [ref=e1037]: FREE delivery Thu, 9 Apr
+                          - generic "Only 2 left in stock." [ref=e1039]
+                        - button "Add to cart" [ref=e1053] [cursor=pointer]
+                - listitem [ref=e1056]:
+                  - generic [ref=e1062]:
+                    - link [ref=e1068] [cursor=pointer]:
+                      - /url: /Samsung-Galaxy-Awesome-Black-Offers/dp/B0DYDSSVW6/ref=sr_1_12?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-12
+                      - img [ref=e1070]
+                    - generic [ref=e1073]:
+                      - link "Samsung Galaxy A36 5G (Awesome Black, 8GB, 128GB) _with Other Offers" [ref=e1075] [cursor=pointer]:
+                        - /url: /Samsung-Galaxy-Awesome-Black-Offers/dp/B0DYDSSVW6/ref=sr_1_12?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-12
+                        - heading "Samsung Galaxy A36 5G (Awesome Black, 8GB, 128GB) _with Other Offers" [level=2] [ref=e1076]
+                      - generic [ref=e1078]:
+                        - text: "4.2"
+                        - button "4.2 out of 5 stars, rating details" [ref=e1080] [cursor=pointer]:
+                          - generic [ref=e1082]: 4.2 out of 5 stars
+                        - link "611 ratings" [ref=e1084] [cursor=pointer]:
+                          - /url: /Samsung-Galaxy-Awesome-Black-Offers/dp/B0DYDSSVW6/ref=sr_1_12?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-12#customerReviews
+                          - text: (611)
+                      - generic [ref=e1087]:
+                        - generic [ref=e1088]:
+                          - generic [ref=e1090]:
+                            - generic [ref=e1091]: Price, product page
+                            - 'link "₹29,749 M.R.P: ₹35,999 M.R.P: ₹35,999" [ref=e1092] [cursor=pointer]':
+                              - /url: /Samsung-Galaxy-Awesome-Black-Offers/dp/B0DYDSSVW6/ref=sr_1_12?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-12
+                              - generic [ref=e1093]:
+                                - generic [ref=e1094]: ₹29,749
+                                - generic [ref=e1095]: ₹29,749
+                              - generic [ref=e1096]: "M.R.P: ₹35,999"
+                              - generic [ref=e1097]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1098]:
+                                  - generic [ref=e1099]: ₹35,999
+                                  - text: ₹35,999
+                            - text: (17% off)
+                          - generic [ref=e1103]:
+                            - generic [ref=e1104]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1105]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1110]: FREE delivery Fri, 10 Apr
+                        - button "Add to cart" [ref=e1124] [cursor=pointer]
+                        - group "colours available" [ref=e1126]:
+                          - list [ref=e1127]:
+                            - generic [ref=e1128]:
+                              - listitem:
+                                - link "Awesome Black":
+                                  - /url: /Samsung-Galaxy-Awesome-Black-Offers/dp/B0DYDSSVW6/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-12
+                            - generic [ref=e1131]:
+                              - listitem:
+                                - link "Awesome Lavender":
+                                  - /url: /Samsung-Galaxy-Awesome-Black-Offers/dp/B0DYDRDBWC/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-12
+                            - generic [ref=e1134]:
+                              - listitem:
+                                - link "Awesome White":
+                                  - /url: /Samsung-Galaxy-Awesome-Black-Offers/dp/B0DYDSKJJW/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-12
+                - listitem [ref=e1139]:
+                  - generic [ref=e1145]:
+                    - link [ref=e1151] [cursor=pointer]:
+                      - /url: /Samsung-Galaxy-F17-Violet-Pop/dp/B0FRSW8QRX/ref=sr_1_13?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-13
+                      - img [ref=e1153]
+                    - generic [ref=e1156]:
+                      - link "Samsung Galaxy F17 5G (Violet Pop, 128 GB) (6 GB RAM)" [ref=e1158] [cursor=pointer]:
+                        - /url: /Samsung-Galaxy-F17-Violet-Pop/dp/B0FRSW8QRX/ref=sr_1_13?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-13
+                        - heading "Samsung Galaxy F17 5G (Violet Pop, 128 GB) (6 GB RAM)" [level=2] [ref=e1159]
+                      - generic [ref=e1160]:
+                        - generic [ref=e1161]:
+                          - text: "3.8"
+                          - button "3.8 out of 5 stars, rating details" [ref=e1163] [cursor=pointer]:
+                            - generic [ref=e1165]: 3.8 out of 5 stars
+                          - link "20 ratings" [ref=e1167] [cursor=pointer]:
+                            - /url: /Samsung-Galaxy-F17-Violet-Pop/dp/B0FRSW8QRX/ref=sr_1_13?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-13#customerReviews
+                            - text: (20)
+                        - generic [ref=e1168]: 100+ bought in past month
+                      - generic [ref=e1171]:
+                        - generic [ref=e1172]:
+                          - generic [ref=e1174]:
+                            - generic [ref=e1175]: Price, product page
+                            - 'link "₹17,979 M.R.P: ₹20,999 M.R.P: ₹20,999" [ref=e1176] [cursor=pointer]':
+                              - /url: /Samsung-Galaxy-F17-Violet-Pop/dp/B0FRSW8QRX/ref=sr_1_13?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-13
+                              - generic [ref=e1177]:
+                                - generic [ref=e1178]: ₹17,979
+                                - generic [ref=e1179]: ₹17,979
+                              - generic [ref=e1180]: "M.R.P: ₹20,999"
+                              - generic [ref=e1181]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1182]:
+                                  - generic [ref=e1183]: ₹20,999
+                                  - text: ₹20,999
+                            - text: (14% off)
+                          - generic [ref=e1187]:
+                            - generic [ref=e1188]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1189]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1192]:
+                          - generic [ref=e1194]: FREE delivery Mon, 6 Apr
+                          - generic [ref=e1196]: Or fastest delivery Tomorrow, 5 Apr
+                        - button "Add to cart" [ref=e1210] [cursor=pointer]
+                        - generic [ref=e1212]:
+                          - text: More Buying Choices
+                          - text: ₹17,899
+                          - link "(2 new offers)" [ref=e1214] [cursor=pointer]:
+                            - /url: /gp/offer-listing/B0FRSW8QRX/ref=sr_1_13_olp?rnid=44349045031&keywords=mobile+smartphones+under+30000&dib_tag=se&dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&qid=1775302093&sr=8-13&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031
+                - listitem [ref=e1217]:
+                  - generic [ref=e1223]:
+                    - link [ref=e1229] [cursor=pointer]:
+                      - /url: /Samsung-Storage-Display-Features-Battery/dp/B0FZCGBXZL/ref=sr_1_14?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-14
+                      - img [ref=e1231]
+                    - generic [ref=e1234]:
+                      - link "Samsung Galaxy F56 5G (Violet, 8GB RAM, 128GB Storage) | Super AMOLED+ 120Hz Display | AI Features | 50MP Triple Camera | 5000 mAh Battery" [ref=e1236] [cursor=pointer]:
+                        - /url: /Samsung-Storage-Display-Features-Battery/dp/B0FZCGBXZL/ref=sr_1_14?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-14
+                        - heading "Samsung Galaxy F56 5G (Violet, 8GB RAM, 128GB Storage) | Super AMOLED+ 120Hz Display | AI Features | 50MP Triple Camera | 5000 mAh Battery" [level=2] [ref=e1237]
+                      - generic [ref=e1239]:
+                        - text: "4.2"
+                        - button "4.2 out of 5 stars, rating details" [ref=e1241] [cursor=pointer]:
+                          - generic [ref=e1243]: 4.2 out of 5 stars
+                        - link "10 ratings" [ref=e1245] [cursor=pointer]:
+                          - /url: /Samsung-Storage-Display-Features-Battery/dp/B0FZCGBXZL/ref=sr_1_14?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-14#customerReviews
+                          - text: (10)
+                      - generic [ref=e1248]:
+                        - generic [ref=e1249]:
+                          - generic [ref=e1251]:
+                            - generic [ref=e1252]: Price, product page
+                            - 'link "₹23,206 M.R.P: ₹33,999 M.R.P: ₹33,999" [ref=e1253] [cursor=pointer]':
+                              - /url: /Samsung-Storage-Display-Features-Battery/dp/B0FZCGBXZL/ref=sr_1_14?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-14
+                              - generic [ref=e1254]:
+                                - generic [ref=e1255]: ₹23,206
+                                - generic [ref=e1256]: ₹23,206
+                              - generic [ref=e1257]: "M.R.P: ₹33,999"
+                              - generic [ref=e1258]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1259]:
+                                  - generic [ref=e1260]: ₹33,999
+                                  - text: ₹33,999
+                            - text: (32% off)
+                          - generic [ref=e1264]:
+                            - generic [ref=e1265]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1266]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1269]:
+                          - generic [ref=e1271]: FREE delivery Mon, 6 Apr
+                          - generic [ref=e1273]: Or fastest delivery Tomorrow, 5 Apr
+                        - button "Add to cart" [ref=e1287] [cursor=pointer]
+                - listitem [ref=e1290]:
+                  - generic [ref=e1296]:
+                    - link [ref=e1302] [cursor=pointer]:
+                      - /url: /SAMSUNG-Galaxy-F56-Green-128/dp/B0FY2K8D9S/ref=sr_1_15?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-15
+                      - img [ref=e1304]
+                    - generic [ref=e1307]:
+                      - link "SAMSUNG Galaxy F56 5G (Green, 128 GB) (8 GB RAM)" [ref=e1309] [cursor=pointer]:
+                        - /url: /SAMSUNG-Galaxy-F56-Green-128/dp/B0FY2K8D9S/ref=sr_1_15?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-15
+                        - heading "SAMSUNG Galaxy F56 5G (Green, 128 GB) (8 GB RAM)" [level=2] [ref=e1310]
+                      - generic [ref=e1312]:
+                        - text: "4.7"
+                        - button "4.7 out of 5 stars, rating details" [ref=e1314] [cursor=pointer]:
+                          - generic [ref=e1316]: 4.7 out of 5 stars
+                        - link "31 ratings" [ref=e1318] [cursor=pointer]:
+                          - /url: /SAMSUNG-Galaxy-F56-Green-128/dp/B0FY2K8D9S/ref=sr_1_15?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-15#customerReviews
+                          - text: (31)
+                      - generic [ref=e1321]:
+                        - generic [ref=e1322]:
+                          - generic [ref=e1324]:
+                            - generic [ref=e1325]: Price, product page
+                            - 'link "₹23,599 M.R.P: ₹30,999 M.R.P: ₹30,999" [ref=e1326] [cursor=pointer]':
+                              - /url: /SAMSUNG-Galaxy-F56-Green-128/dp/B0FY2K8D9S/ref=sr_1_15?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-15
+                              - generic [ref=e1327]:
+                                - generic [ref=e1328]: ₹23,599
+                                - generic [ref=e1329]: ₹23,599
+                              - generic [ref=e1330]: "M.R.P: ₹30,999"
+                              - generic [ref=e1331]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1332]:
+                                  - generic [ref=e1333]: ₹30,999
+                                  - text: ₹30,999
+                            - text: (24% off)
+                          - generic [ref=e1337]:
+                            - generic [ref=e1338]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1339]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1342]:
+                          - generic [ref=e1344]: FREE delivery Mon, 6 Apr
+                          - generic [ref=e1346]: Or fastest delivery Tomorrow, 5 Apr
+                        - button "Add to cart" [ref=e1360] [cursor=pointer]
+                        - generic [ref=e1362]:
+                          - text: More Buying Choices
+                          - text: ₹23,598
+                          - link "(5 new offers)" [ref=e1364] [cursor=pointer]:
+                            - /url: /gp/offer-listing/B0FY2K8D9S/ref=sr_1_15_olp?rnid=44349045031&keywords=mobile+smartphones+under+30000&dib_tag=se&dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&qid=1775302093&sr=8-15&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031
+                - listitem [ref=e1367]:
+                  - generic [ref=e1373]:
+                    - link [ref=e1379] [cursor=pointer]:
+                      - /url: /SAMSUNG-Galaxy-F17-Neo-Black/dp/B0FRSTWZ7D/ref=sr_1_16?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-16
+                      - img [ref=e1381]
+                    - generic [ref=e1384]:
+                      - link "SAMSUNG Galaxy F17 5G (Neo Black, 128 GB) (6 GB RAM)" [ref=e1386] [cursor=pointer]:
+                        - /url: /SAMSUNG-Galaxy-F17-Neo-Black/dp/B0FRSTWZ7D/ref=sr_1_16?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-16
+                        - heading "SAMSUNG Galaxy F17 5G (Neo Black, 128 GB) (6 GB RAM)" [level=2] [ref=e1387]
+                      - generic [ref=e1388]:
+                        - generic [ref=e1389]:
+                          - text: "3.9"
+                          - button "3.9 out of 5 stars, rating details" [ref=e1391] [cursor=pointer]:
+                            - generic [ref=e1393]: 3.9 out of 5 stars
+                          - link "40 ratings" [ref=e1395] [cursor=pointer]:
+                            - /url: /SAMSUNG-Galaxy-F17-Neo-Black/dp/B0FRSTWZ7D/ref=sr_1_16?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-16#customerReviews
+                            - text: (40)
+                        - generic [ref=e1396]: 200+ bought in past month
+                      - generic [ref=e1399]:
+                        - generic [ref=e1400]:
+                          - generic [ref=e1402]:
+                            - generic [ref=e1403]: Price, product page
+                            - 'link "₹17,360 M.R.P: ₹17,999 M.R.P: ₹17,999" [ref=e1404] [cursor=pointer]':
+                              - /url: /SAMSUNG-Galaxy-F17-Neo-Black/dp/B0FRSTWZ7D/ref=sr_1_16?dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&dib_tag=se&keywords=mobile+smartphones+under+30000&qid=1775302093&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031&rnid=44349045031&sr=8-16
+                              - generic [ref=e1405]:
+                                - generic [ref=e1406]: ₹17,360
+                                - generic [ref=e1407]: ₹17,360
+                              - generic [ref=e1408]: "M.R.P: ₹17,999"
+                              - generic [ref=e1409]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1410]:
+                                  - generic [ref=e1411]: ₹17,999
+                                  - text: ₹17,999
+                            - text: (4% off)
+                          - generic [ref=e1415]:
+                            - generic [ref=e1416]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e1417]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e1420]:
+                          - generic [ref=e1422]: FREE delivery Mon, 6 Apr
+                          - generic [ref=e1424]: Or fastest delivery Tomorrow, 5 Apr
+                        - button "Add to cart" [ref=e1438] [cursor=pointer]
+                        - generic [ref=e1440]:
+                          - text: More Buying Choices
+                          - text: ₹16,999
+                          - link "(4 new offers)" [ref=e1442] [cursor=pointer]:
+                            - /url: /gp/offer-listing/B0FRSTWZ7D/ref=sr_1_16_olp?rnid=44349045031&keywords=mobile+smartphones+under+30000&dib_tag=se&dib=eyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0&qid=1775302093&sr=8-16&refinements=p_123%3A46655%2Cp_n_g-1003492455111%3A81332994031
+                - listitem [ref=e1445]:
+                  - generic [ref=e1453]:
+                    - link [ref=e1459] [cursor=pointer]:
+                      - /url: /sspa/click?ie=UTF8&spc=MToyMzU1NTM1Nzk5NjczNTk4OjE3NzUzMDIwOTM6c3BfYnRmOjMwMDg5MzY1NzUyNDQzMjo6MDo6&url=%2FGlacier-Snapdragon-Segments-Slimmest-Charging%2Fdp%2FB0G5G7LCJQ%2Fref%3Dsr_1_17_sspa%3Fdib%3DeyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0%26dib_tag%3Dse%26keywords%3Dmobile%2Bsmartphones%2Bunder%2B30000%26qid%3D1775302093%26refinements%3Dp_123%253A46655%252Cp_n_g-1003492455111%253A81332994031%26rnid%3D44349045031%26sr%3D8-17-spons%26aref%3DPJGQQuvRwm%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=PJGQQuvRwm&sp_cr=ZAZ
+                      - img [ref=e1461]
+                    - generic [ref=e1464]:
+                      - generic [ref=e1465]:
+                        - button "View Sponsored information or leave ad feedback" [ref=e1468] [cursor=pointer]:
+                          - generic [ref=e1469]: Sponsored
+                        - link "Sponsored Ad - REDMI Note 15 5G (Glacier Blue, 8GB RAM 128GB Storage) | 108MP OIS Camera | Snapdragon 6 Gen 3 | 17.2cm Tough Curved AMOLED Screen | Segment's Slimmest Phone | 5520mAh Si/C Battery | 45W Fast Charging" [ref=e1471] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MToyMzU1NTM1Nzk5NjczNTk4OjE3NzUzMDIwOTM6c3BfYnRmOjMwMDg5MzY1NzUyNDQzMjo6MDo6&url=%2FGlacier-Snapdragon-Segments-Slimmest-Charging%2Fdp%2FB0G5G7LCJQ%2Fref%3Dsr_1_17_sspa%3Fdib%3DeyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0%26dib_tag%3Dse%26keywords%3Dmobile%2Bsmartphones%2Bunder%2B30000%26qid%3D1775302093%26refinements%3Dp_123%253A46655%252Cp_n_g-1003492455111%253A81332994031%26rnid%3D44349045031%26sr%3D8-17-spons%26aref%3DPJGQQuvRwm%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=PJGQQuvRwm&sp_cr=ZAZ
+                          - heading "Sponsored Ad - REDMI Note 15 5G (Glacier Blue, 8GB RAM 128GB Storage) | 108MP OIS Camera | Snapdragon 6 Gen 3 | 17.2cm Tough Curved AMOLED Screen | Segment's Slimmest Phone | 5520mAh Si/C Battery | 45W Fast Charging" [level=2] [ref=e1472]: REDMI Note 15 5G (Glacier Blue, 8GB RAM 128GB Storage) | 108MP OIS Camera | Snapdragon 6 Gen 3 | 17.2cm Tough Curved AMOLED Screen | Segment's Slimmest Phone | 5520mAh Si/C Battery | 45W Fast Charging
+                      - generic [ref=e1473]:
+                        - generic [ref=e1474]:
+                          - text: "4.1"
+                          - button "4.1 out of 5 stars, rating details" [ref=e1476] [cursor=pointer]:
+                            - generic [ref=e1478]: 4.1 out of 5 stars
+                          - link "495 ratings" [ref=e1480] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToyMzU1NTM1Nzk5NjczNTk4OjE3NzUzMDIwOTM6c3BfYnRmOjMwMDg5MzY1NzUyNDQzMjo6MDo6&url=%2FGlacier-Snapdragon-Segments-Slimmest-Charging%2Fdp%2FB0G5G7LCJQ%2Fref%3Dsr_1_17_sspa%3Fdib%3DeyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0%26dib_tag%3Dse%26keywords%3Dmobile%2Bsmartphones%2Bunder%2B30000%26qid%3D1775302093%26refinements%3Dp_123%253A46655%252Cp_n_g-1003492455111%253A81332994031%26rnid%3D44349045031%26sr%3D8-17-spons%26aref%3DPJGQQuvRwm%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=PJGQQuvRwm&sp_cr=ZAZ#customerReviews
+                            - text: (495)
+                        - generic [ref=e1481]: 500+ bought in past month
+                      - generic [ref=e1484]:
+                        - generic [ref=e1485]:
+                          - generic [ref=e1487]:
+                            - generic [ref=e1488]: Price, product page
+                            - 'link "₹24,999 M.R.P: ₹26,999 M.R.P: ₹26,999" [ref=e1489] [cursor=pointer]':
+                              - /url: /sspa/click?ie=UTF8&spc=MToyMzU1NTM1Nzk5NjczNTk4OjE3NzUzMDIwOTM6c3BfYnRmOjMwMDg5MzY1NzUyNDQzMjo6MDo6&url=%2FGlacier-Snapdragon-Segments-Slimmest-Charging%2Fdp%2FB0G5G7LCJQ%2Fref%3Dsr_1_17_sspa%3Fdib%3DeyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0%26dib_tag%3Dse%26keywords%3Dmobile%2Bsmartphones%2Bunder%2B30000%26qid%3D1775302093%26refinements%3Dp_123%253A46655%252Cp_n_g-1003492455111%253A81332994031%26rnid%3D44349045031%26sr%3D8-17-spons%26aref%3DPJGQQuvRwm%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=PJGQQuvRwm&sp_cr=ZAZ
+                              - generic [ref=e1490]:
+                                - generic [ref=e1491]: ₹24,999
+                                - generic [ref=e1492]: ₹24,999
+                              - generic [ref=e1493]: "M.R.P: ₹26,999"
+                              - generic [ref=e1494]:
+                                - text: "M.R.P:"
+                                - generic [ref=e1495]:
+                                  - generic [ref=e1496]: ₹26,999
+                                  - text: ₹26,999
+                            - text: (7% off)
+                          - generic [ref=e1500]:
+                            - generic [ref=e1501]: 10% Off on select cards
+                            - generic [ref=e1502]: 10% Off on select cards
+                        - generic [ref=e1507]: FREE delivery Mon, 6 Apr
+                        - button "Add to cart" [ref=e1521] [cursor=pointer]
+                        - group "colours available" [ref=e1523]:
+                          - list
+                          - link "+1 other color/pattern" [ref=e1525] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MToyMzU1NTM1Nzk5NjczNTk4OjE3NzUzMDIwOTM6c3BfYnRmOjMwMDg5MzY1NzUyNDQzMjo6MDo6&url=%2FGlacier-Snapdragon-Segments-Slimmest-Charging%2Fdp%2FB0G5G7LCJQ%2Fref%3Dsr_1_17_sspa%3Fdib%3DeyJ2IjoiMSJ9.TOkx5np4eyM7bMkMOb5OGSnJ1cDaPEyd4vXM-jPYCjBH0dwncSFn4fZ0obG7ZIKStGbN-SwGBUQbMqRPZsrZt864TWfe_L9YhxU6_Sc7DwtPtl0stzbzF-b2YMv4PqMYPRw5cZEnzBkSBoU7JiT34uHx1LDkS6dCB466WfWWAuc02p-M3aFwSuSEGFpjsH_1n7x5ImftpaTfs5JDJ-GBH-mULzsMgw9JdaQAgEY2o2s.yJh3AQsv8iOeK48PEP-V2XGdNK39I3OF3MxUu4vixq0%26dib_tag%3Dse%26keywords%3Dmobile%2Bsmartphones%2Bunder%2B30000%26qid%3D1775302093%26refinements%3Dp_123%253A46655%252Cp_n_g-1003492455111%253A81332994031%26rnid%3D44349045031%26sr%3D8-17-spons%26aref%3DPJGQQuvRwm%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1&aref=PJGQQuvRwm&sp_cr=ZAZ
+          - navigation "pagination" [ref=e1530]:
+            - list [ref=e1532]:
+              - listitem [ref=e1533]:
+                - button "Previous" [disabled] [ref=e1535]:
+                  - img [ref=e1536]
+                  - text: Previous
+              - listitem [ref=e1538]:
+                - button "Page 1" [ref=e1540]: "1"
+              - listitem [ref=e1541]:
+                - button "Go to page 2" [ref=e1543] [cursor=pointer]: "2"
+              - listitem [ref=e1544]:
+                - button "Go to page 3" [ref=e1546] [cursor=pointer]: "3"
+              - listitem [ref=e1547]:
+                - button "Go to next page, page 2" [ref=e1549] [cursor=pointer]:
+                  - text: Next
+                  - img [ref=e1550]
+          - generic [ref=e1554]:
+            - separator [ref=e1555]
+            - generic [ref=e1556]:
+              - heading "Items related to your search" [ref=e1557]
+              - button "Leave feedback on Sponsored ad" [ref=e1562] [cursor=pointer]: Sponsored
+              - generic [ref=e1566]:
+                - generic [ref=e1568]:
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JO6f3DCeRjdWetfPMohqfwEAAAGdWEArrAoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDIgICCBar4j/clv1c_ek-IBAE2ErbezDMXGg1J6s20sZKz0oCBhV1DRgNCt_8SPvqe7tB_B4U9YvvZVC0eprcpwBWCG8mRvOwH9GP79c_b_jo4RbmWqajlLtfQ3Nxsy3CLhCmOGyiQ4np1o9j5kX_eluqeIcsNwNq5Dy84RtTesJ0dl0laiMHMg5eaTQYRWkG33Jr0kJv6wKtLjhMC3bXTw1JRZ5-YFcjctEUdYE7eG148R28kssUwuG3o1_0-zTJnTvwFWLEy0L2JF12qHC_DvmD-Qlf7iCaRw8LUdMtRzJX9tsbNOEhYgDbvxTrJqrjAZF3u-breK4jQDUec_10RyxqSViNZaFX2c1rvWp7I6fr2BE3wQH6T3zhrNqSIUPR9AAgWmCcqzjALozC4ppw5uArKSqlvubMnGnh1gn_wf5h3hNogwY5bLjeoCzDex4lWwyu557ghQxb3IfDIMWyuuyk3szuIbgYBW3POfrdAg1BSOAdwbarB00bbPsgb8Acx37qvuS-7bquCOWis-T4stPZWHmgjGMbiuQKxMtGhxWkFe3rsnPtq4Ubk4Lk9Ub5z9T0ZAIyANV5qXD7T458nGbxjHnIFKyuJHqeeDxunypzyP1lP1ZYr-s6JGPk1-KnLWZhlx-UoNvjwkr7upi2ZkN2c8YYdqAc0WqDizUMAL9fR23MzMBhSODFOQjXpoe9wvDInJKT05iu4MMxqWWGeDArvtoVbRr7J6UPtNlN27h3jmw3d7UhHmMSDyljtankY7505tGFk4-zzGJ55-RTOkbdmby659n3EQdSdAlmqUNL5_yNKZwzpNfusFzfUbVJ3Jphz6NIkmz5GJX88jL5Df6i9E6nKDdqUnR2q5_1-C35lVvRjSuVSdOtk4FHeDMFsfaRBkmzczI7ZTwbcrdJ8RxcNePYeMf0jc3uCwJdYn9xjRGP7jWY8mKg6AR_eecxz5TwnmeuqR4phfnFhFe6ZAeSiKkNFAF9okpAlNiKjdTlvQ8mKx5LCOe3_h6RjiS6CKhLHGD6TKTfilGp8bl3VDW--NPfspQGlyZuIPqA6x5t1-OTifR9GgY8EYcSoIsE8LW89FWFts-ml2vxopgUV5qgg_a1NvSSqoxZYiHYM9DfR1RHOBvlkKZ_3MTQUTRGn0IaUUfVHWWQkRuXsySp8OQwocggqn38T7wyUP__MHKUL5EcGSBHXu_lyslvXSTzMsGj9TPmRZNWgd8a1cPmM77MqlReiIj3oUmRh45bkfyTaMW13B6qPaGe8f6kdzH5BE3COx2DxEsUqCMnI2aurMl7zux6Di1b5H7zH5TNEIiKpF6jo_UJRFmqv0pvprGLssD1vJ6cawEXPYHj8GIC15nrmCxgbiLjPvWyDJcXjCl8O5_Vp6_SbMt-Wtp6-RhijXpsktBrTDoxnD3REeuDMeJWbnYB5OdHTNv3FlwuZLxEvlfN8jgCZaWvD63trEBLwubHBBvlgxcQY4-eZuae6PWaiyfOqp_NcG0zcymVNjEeSfVB3jVk5SIIR0-yaX1JrnLk9pt6xG2-sGTLGq9ZNahAGW67TOsbdqk1i8F6_AU7T32Za-UmcEAgvp7y54DYVhwWJuUe_cica9hyO7fLboSFyTKbYZHI2oPe1TbBfYDdZeZpn31YrJUkTXk0jafT-ZpgjBaeJ_Ar1ODrkRdh5EiOgNPmasj_rB9o8W1kM/https://www.amazon.in/stores/page/65580D7E-B8E8-493E-AA14-F76CCF7C6390/?_encoding=UTF8&store_ref=SB_A0884888320KGSA41G3GO-A033002132O9HCCY0ED23&pd_rd_plhdr=t&aaxitk=427f9b81818c8036a5f305c97c6d49a2&hsa_cr_id=2910836020202&lp_asins=8126520272%2C9351194183%2C8126570962&lp_query=mobile%20smartphones%20under%2030000&lp_slot=desktop-hsa-3psl&aref=aS7gl100ic&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=jogra&content-id=amzn1.sym.bc606c7d-efde-4100-b402-6b6b85a5936f%3Aamzn1.sym.bc606c7d-efde-4100-b402-6b6b85a5936f&pf_rd_p=bc606c7d-efde-4100-b402-6b6b85a5936f&pf_rd_r=C9B0WC6FFZZAZGQTV30C&pd_rd_wg=jBZab&pd_rd_r=5b6cf57e-38d3-43d9-8d1e-aefeb6e36ff5
+                      - link "Wiley" [ref=e1569] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JO6f3DCeRjdWetfPMohqfwEAAAGdWEArrAoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDIgICCBar4j/clv1c_ek-IBAE2ErbezDMXGg1J6s20sZKz0oCBhV1DRgNCt_8SPvqe7tB_B4U9YvvZVC0eprcpwBWCG8mRvOwH9GP79c_b_jo4RbmWqajlLtfQ3Nxsy3CLhCmOGyiQ4np1o9j5kX_eluqeIcsNwNq5Dy84RtTesJ0dl0laiMHMg5eaTQYRWkG33Jr0kJv6wKtLjhMC3bXTw1JRZ5-YFcjctEUdYE7eG148R28kssUwuG3o1_0-zTJnTvwFWLEy0L2JF12qHC_DvmD-Qlf7iCaRw8LUdMtRzJX9tsbNOEhYgDbvxTrJqrjAZF3u-breK4jQDUec_10RyxqSViNZaFX2c1rvWp7I6fr2BE3wQH6T3zhrNqSIUPR9AAgWmCcqzjALozC4ppw5uArKSqlvubMnGnh1gn_wf5h3hNogwY5bLjeoCzDex4lWwyu557ghQxb3IfDIMWyuuyk3szuIbgYBW3POfrdAg1BSOAdwbarB00bbPsgb8Acx37qvuS-7bquCOWis-T4stPZWHmgjGMbiuQKxMtGhxWkFe3rsnPtq4Ubk4Lk9Ub5z9T0ZAIyANV5qXD7T458nGbxjHnIFKyuJHqeeDxunypzyP1lP1ZYr-s6JGPk1-KnLWZhlx-UoNvjwkr7upi2ZkN2c8YYdqAc0WqDizUMAL9fR23MzMBhSODFOQjXpoe9wvDInJKT05iu4MMxqWWGeDArvtoVbRr7J6UPtNlN27h3jmw3d7UhHmMSDyljtankY7505tGFk4-zzGJ55-RTOkbdmby659n3EQdSdAlmqUNL5_yNKZwzpNfusFzfUbVJ3Jphz6NIkmz5GJX88jL5Df6i9E6nKDdqUnR2q5_1-C35lVvRjSuVSdOtk4FHeDMFsfaRBkmzczI7ZTwbcrdJ8RxcNePYeMf0jc3uCwJdYn9xjRGP7jWY8mKg6AR_eecxz5TwnmeuqR4phfnFhFe6ZAeSiKkNFAF9okpAlNiKjdTlvQ8mKx5LCOe3_h6RjiS6CKhLHGD6TKTfilGp8bl3VDW--NPfspQGlyZuIPqA6x5t1-OTifR9GgY8EYcSoIsE8LW89FWFts-ml2vxopgUV5qgg_a1NvSSqoxZYiHYM9DfR1RHOBvlkKZ_3MTQUTRGn0IaUUfVHWWQkRuXsySp8OQwocggqn38T7wyUP__MHKUL5EcGSBHXu_lyslvXSTzMsGj9TPmRZNWgd8a1cPmM77MqlReiIj3oUmRh45bkfyTaMW13B6qPaGe8f6kdzH5BE3COx2DxEsUqCMnI2aurMl7zux6Di1b5H7zH5TNEIiKpF6jo_UJRFmqv0pvprGLssD1vJ6cawEXPYHj8GIC15nrmCxgbiLjPvWyDJcXjCl8O5_Vp6_SbMt-Wtp6-RhijXpsktBrTDoxnD3REeuDMeJWbnYB5OdHTNv3FlwuZLxEvlfN8jgCZaWvD63trEBLwubHBBvlgxcQY4-eZuae6PWaiyfOqp_NcG0zcymVNjEeSfVB3jVk5SIIR0-yaX1JrnLk9pt6xG2-sGTLGq9ZNahAGW67TOsbdqk1i8F6_AU7T32Za-UmcEAgvp7y54DYVhwWJuUe_cica9hyO7fLboSFyTKbYZHI2oPe1TbBfYDdZeZpn31YrJUkTXk0jafT-ZpgjBaeJ_Ar1ODrkRdh5EiOgNPmasj_rB9o8W1kM/https://www.amazon.in/stores/page/65580D7E-B8E8-493E-AA14-F76CCF7C6390/?_encoding=UTF8&store_ref=SB_A0884888320KGSA41G3GO-A033002132O9HCCY0ED23&pd_rd_plhdr=t&aaxitk=427f9b81818c8036a5f305c97c6d49a2&hsa_cr_id=2910836020202&lp_asins=8126520272%2C9351194183%2C8126570962&lp_query=mobile%20smartphones%20under%2030000&lp_slot=desktop-hsa-3psl&aref=aS7gl100ic&ref_=sbx_be_s_3psl_mbd_mb0_ls&pd_rd_w=jogra&content-id=amzn1.sym.bc606c7d-efde-4100-b402-6b6b85a5936f%3Aamzn1.sym.bc606c7d-efde-4100-b402-6b6b85a5936f&pf_rd_p=bc606c7d-efde-4100-b402-6b6b85a5936f&pf_rd_r=C9B0WC6FFZZAZGQTV30C&pd_rd_wg=jBZab&pd_rd_r=5b6cf57e-38d3-43d9-8d1e-aefeb6e36ff5
+                        - img "Wiley" [ref=e1570]
+                      - generic [ref=e1572]:
+                        - generic [ref=e1573]:
+                          - link [ref=e1574] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JO6f3DCeRjdWetfPMohqfwEAAAGdWEArrAoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDIgICCBar4j/clv1c_ek-IBAE2ErbezDMXGg1J6s20sZKz0oCBhV1DRgNCt_8SPvqe7tB_B4U9YvvZVC0eprcpwBWCG8mRvOwH9GP79c_b_jo4RbmWqajlLtfQ3Nxsy3CLhCmOGyiQ4np1o9j5kX_eluqeIcsNwNq5Dy84RtTesJ0dl0laiMHMg5eaTQYRWkG33Jr0kJv6wKtLjhMC3bXTw1JRZ5-YFcjctEUdYE7eG148R28kssUwuG3o1_0-zTJnTvwFWLEy0L2JF12qHC_DvmD-Qlf7iCaRw8LUdMtRzJX9tsbNOEhYgDbvxTrJqrjAZF3u-breK4jQDUec_10RyxqSViNZaFX2c1rvWp7I6fr2BE3wQH6T3zhrNqSIUPR9AAgWmCcqzjALozC4ppw5uArKSqlvubMnGnh1gn_wf5h3hNogwY5bLjeoCzDex4lWwyu557ghQxb3IfDIMWyuuyk3szuIbgYBW3POfrdAg1BSOAdwbarB00bbPsgb8Acx37qvuS-7bquCOWis-T4stPZWHmgjGMbiuQKxMtGhxWkFe3rsnPtq4Ubk4Lk9Ub5z9T0ZAIyANV5qXD7T458nGbxjHnIFKyuJHqeeDxunypzyP1lP1ZYr-s6JGPk1-KnLWZhlx-UoNvjwkr7upi2ZkN2c8YYdqAc0WqDizUMAL9fR23MzMBhSODFOQjXpoe9wvDInJKT05iu4MMxqWWGeDArvtoVbRr7J6UPtNlN27h3jmw3d7UhHmMSDyljtankY7505tGFk4-zzGJ55-RTOkbdmby659n3EQdSdAlmqUNL5_yNKZwzpNfusFzfUbVJ3Jphz6NIkmz5GJX88jL5Df6i9E6nKDdqUnR2q5_1-C35lVvRjSuVSdOtk4FHeDMFsfaRBkmzczI7ZTwbcrdJ8RxcNePYeMf0jc3uCwJdYn9xjRGP7jWY8mKg6AR_eecxz5TwnmeuqR4phfnFhFe6ZAeSiKkNFAF9okpAlNiKjdTlvQ8mKx5LCOe3_h6RjiS6CKhLHGD6TKTfilGp8bl3VDW--NPfspQGlyZuIPqA6x5t1-OTifR9GgY8EYcSoIsE8LW89FWFts-ml2vxopgUV5qgg_a1NvSSqoxZYiHYM9DfR1RHOBvlkKZ_3MTQUTRGn0IaUUfVHWWQkRuXsySp8OQwocggqn38T7wyUP__MHKUL5EcGSBHXu_lyslvXSTzMsGj9TPmRZNWgd8a1cPmM77MqlReiIj3oUmRh45bkfyTaMW13B6qPaGe8f6kdzH5BE3COx2DxEsUqCMnI2aurMl7zux6Di1b5H7zH5TNEIiKpF6jo_UJRFmqv0pvprGLssD1vJ6cawEXPYHj8GIC15nrmCxgbiLjPvWyDJcXjCl8O5_Vp6_SbMt-Wtp6-RhijXpsktBrTDoxnD3REeuDMeJWbnYB5OdHTNv3FlwuZLxEvlfN8jgCZaWvD63trEBLwubHBBvlgxcQY4-eZuae6PWaiyfOqp_NcG0zcymVNjEeSfVB3jVk5SIIR0-yaX1JrnLk9pt6xG2-sGTLGq9ZNahAGW67TOsbdqk1i8F6_AU7T32Za-UmcEAgvp7y54DYVhwWJuUe_cica9hyO7fLboSFyTKbYZHI2oPe1TbBfYDdZeZpn31YrJUkTXk0jafT-ZpgjBaeJ_Ar1ODrkRdh5EiOgNPmasj_rB9o8W1kM/https://www.amazon.in/stores/page/65580D7E-B8E8-493E-AA14-F76CCF7C6390/?_encoding=UTF8&store_ref=SB_A0884888320KGSA41G3GO-A033002132O9HCCY0ED23&pd_rd_plhdr=t&aaxitk=427f9b81818c8036a5f305c97c6d49a2&hsa_cr_id=2910836020202&lp_asins=8126520272%2C9351194183%2C8126570962&lp_query=mobile%20smartphones%20under%2030000&lp_slot=desktop-hsa-3psl&aref=aS7gl100ic&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=jogra&content-id=amzn1.sym.bc606c7d-efde-4100-b402-6b6b85a5936f%3Aamzn1.sym.bc606c7d-efde-4100-b402-6b6b85a5936f&pf_rd_p=bc606c7d-efde-4100-b402-6b6b85a5936f&pf_rd_r=C9B0WC6FFZZAZGQTV30C&pd_rd_wg=jBZab&pd_rd_r=5b6cf57e-38d3-43d9-8d1e-aefeb6e36ff5
+                          - link "Wiley" [ref=e1575] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JO6f3DCeRjdWetfPMohqfwEAAAGdWEArrAoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDIgICCBar4j/clv1c_ek-IBAE2ErbezDMXGg1J6s20sZKz0oCBhV1DRgNCt_8SPvqe7tB_B4U9YvvZVC0eprcpwBWCG8mRvOwH9GP79c_b_jo4RbmWqajlLtfQ3Nxsy3CLhCmOGyiQ4np1o9j5kX_eluqeIcsNwNq5Dy84RtTesJ0dl0laiMHMg5eaTQYRWkG33Jr0kJv6wKtLjhMC3bXTw1JRZ5-YFcjctEUdYE7eG148R28kssUwuG3o1_0-zTJnTvwFWLEy0L2JF12qHC_DvmD-Qlf7iCaRw8LUdMtRzJX9tsbNOEhYgDbvxTrJqrjAZF3u-breK4jQDUec_10RyxqSViNZaFX2c1rvWp7I6fr2BE3wQH6T3zhrNqSIUPR9AAgWmCcqzjALozC4ppw5uArKSqlvubMnGnh1gn_wf5h3hNogwY5bLjeoCzDex4lWwyu557ghQxb3IfDIMWyuuyk3szuIbgYBW3POfrdAg1BSOAdwbarB00bbPsgb8Acx37qvuS-7bquCOWis-T4stPZWHmgjGMbiuQKxMtGhxWkFe3rsnPtq4Ubk4Lk9Ub5z9T0ZAIyANV5qXD7T458nGbxjHnIFKyuJHqeeDxunypzyP1lP1ZYr-s6JGPk1-KnLWZhlx-UoNvjwkr7upi2ZkN2c8YYdqAc0WqDizUMAL9fR23MzMBhSODFOQjXpoe9wvDInJKT05iu4MMxqWWGeDArvtoVbRr7J6UPtNlN27h3jmw3d7UhHmMSDyljtankY7505tGFk4-zzGJ55-RTOkbdmby659n3EQdSdAlmqUNL5_yNKZwzpNfusFzfUbVJ3Jphz6NIkmz5GJX88jL5Df6i9E6nKDdqUnR2q5_1-C35lVvRjSuVSdOtk4FHeDMFsfaRBkmzczI7ZTwbcrdJ8RxcNePYeMf0jc3uCwJdYn9xjRGP7jWY8mKg6AR_eecxz5TwnmeuqR4phfnFhFe6ZAeSiKkNFAF9okpAlNiKjdTlvQ8mKx5LCOe3_h6RjiS6CKhLHGD6TKTfilGp8bl3VDW--NPfspQGlyZuIPqA6x5t1-OTifR9GgY8EYcSoIsE8LW89FWFts-ml2vxopgUV5qgg_a1NvSSqoxZYiHYM9DfR1RHOBvlkKZ_3MTQUTRGn0IaUUfVHWWQkRuXsySp8OQwocggqn38T7wyUP__MHKUL5EcGSBHXu_lyslvXSTzMsGj9TPmRZNWgd8a1cPmM77MqlReiIj3oUmRh45bkfyTaMW13B6qPaGe8f6kdzH5BE3COx2DxEsUqCMnI2aurMl7zux6Di1b5H7zH5TNEIiKpF6jo_UJRFmqv0pvprGLssD1vJ6cawEXPYHj8GIC15nrmCxgbiLjPvWyDJcXjCl8O5_Vp6_SbMt-Wtp6-RhijXpsktBrTDoxnD3REeuDMeJWbnYB5OdHTNv3FlwuZLxEvlfN8jgCZaWvD63trEBLwubHBBvlgxcQY4-eZuae6PWaiyfOqp_NcG0zcymVNjEeSfVB3jVk5SIIR0-yaX1JrnLk9pt6xG2-sGTLGq9ZNahAGW67TOsbdqk1i8F6_AU7T32Za-UmcEAgvp7y54DYVhwWJuUe_cica9hyO7fLboSFyTKbYZHI2oPe1TbBfYDdZeZpn31YrJUkTXk0jafT-ZpgjBaeJ_Ar1ODrkRdh5EiOgNPmasj_rB9o8W1kM/https://www.amazon.in/stores/page/65580D7E-B8E8-493E-AA14-F76CCF7C6390/?_encoding=UTF8&store_ref=SB_A0884888320KGSA41G3GO-A033002132O9HCCY0ED23&pd_rd_plhdr=t&aaxitk=427f9b81818c8036a5f305c97c6d49a2&hsa_cr_id=2910836020202&lp_asins=8126520272%2C9351194183%2C8126570962&lp_query=mobile%20smartphones%20under%2030000&lp_slot=desktop-hsa-3psl&aref=aS7gl100ic&ref_=sbx_be_s_3psl_mbd_mb0_logo&pd_rd_w=jogra&content-id=amzn1.sym.bc606c7d-efde-4100-b402-6b6b85a5936f%3Aamzn1.sym.bc606c7d-efde-4100-b402-6b6b85a5936f&pf_rd_p=bc606c7d-efde-4100-b402-6b6b85a5936f&pf_rd_r=C9B0WC6FFZZAZGQTV30C&pd_rd_wg=jBZab&pd_rd_r=5b6cf57e-38d3-43d9-8d1e-aefeb6e36ff5
+                            - img "Wiley" [ref=e1577]
+                        - generic [ref=e1578]:
+                          - link [ref=e1579] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JO6f3DCeRjdWetfPMohqfwEAAAGdWEArrAoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDIgICCBar4j/clv1c_ek-IBAE2ErbezDMXGg1J6s20sZKz0oCBhV1DRgNCt_8SPvqe7tB_B4U9YvvZVC0eprcpwBWCG8mRvOwH9GP79c_b_jo4RbmWqajlLtfQ3Nxsy3CLhCmOGyiQ4np1o9j5kX_eluqeIcsNwNq5Dy84RtTesJ0dl0laiMHMg5eaTQYRWkG33Jr0kJv6wKtLjhMC3bXTw1JRZ5-YFcjctEUdYE7eG148R28kssUwuG3o1_0-zTJnTvwFWLEy0L2JF12qHC_DvmD-Qlf7iCaRw8LUdMtRzJX9tsbNOEhYgDbvxTrJqrjAZF3u-breK4jQDUec_10RyxqSViNZaFX2c1rvWp7I6fr2BE3wQH6T3zhrNqSIUPR9AAgWmCcqzjALozC4ppw5uArKSqlvubMnGnh1gn_wf5h3hNogwY5bLjeoCzDex4lWwyu557ghQxb3IfDIMWyuuyk3szuIbgYBW3POfrdAg1BSOAdwbarB00bbPsgb8Acx37qvuS-7bquCOWis-T4stPZWHmgjGMbiuQKxMtGhxWkFe3rsnPtq4Ubk4Lk9Ub5z9T0ZAIyANV5qXD7T458nGbxjHnIFKyuJHqeeDxunypzyP1lP1ZYr-s6JGPk1-KnLWZhlx-UoNvjwkr7upi2ZkN2c8YYdqAc0WqDizUMAL9fR23MzMBhSODFOQjXpoe9wvDInJKT05iu4MMxqWWGeDArvtoVbRr7J6UPtNlN27h3jmw3d7UhHmMSDyljtankY7505tGFk4-zzGJ55-RTOkbdmby659n3EQdSdAlmqUNL5_yNKZwzpNfusFzfUbVJ3Jphz6NIkmz5GJX88jL5Df6i9E6nKDdqUnR2q5_1-C35lVvRjSuVSdOtk4FHeDMFsfaRBkmzczI7ZTwbcrdJ8RxcNePYeMf0jc3uCwJdYn9xjRGP7jWY8mKg6AR_eecxz5TwnmeuqR4phfnFhFe6ZAeSiKkNFAF9okpAlNiKjdTlvQ8mKx5LCOe3_h6RjiS6CKhLHGD6TKTfilGp8bl3VDW--NPfspQGlyZuIPqA6x5t1-OTifR9GgY8EYcSoIsE8LW89FWFts-ml2vxopgUV5qgg_a1NvSSqoxZYiHYM9DfR1RHOBvlkKZ_3MTQUTRGn0IaUUfVHWWQkRuXsySp8OQwocggqn38T7wyUP__MHKUL5EcGSBHXu_lyslvXSTzMsGj9TPmRZNWgd8a1cPmM77MqlReiIj3oUmRh45bkfyTaMW13B6qPaGe8f6kdzH5BE3COx2DxEsUqCMnI2aurMl7zux6Di1b5H7zH5TNEIiKpF6jo_UJRFmqv0pvprGLssD1vJ6cawEXPYHj8GIC15nrmCxgbiLjPvWyDJcXjCl8O5_Vp6_SbMt-Wtp6-RhijXpsktBrTDoxnD3REeuDMeJWbnYB5OdHTNv3FlwuZLxEvlfN8jgCZaWvD63trEBLwubHBBvlgxcQY4-eZuae6PWaiyfOqp_NcG0zcymVNjEeSfVB3jVk5SIIR0-yaX1JrnLk9pt6xG2-sGTLGq9ZNahAGW67TOsbdqk1i8F6_AU7T32Za-UmcEAgvp7y54DYVhwWJuUe_cica9hyO7fLboSFyTKbYZHI2oPe1TbBfYDdZeZpn31YrJUkTXk0jafT-ZpgjBaeJ_Ar1ODrkRdh5EiOgNPmasj_rB9o8W1kM/https://www.amazon.in/stores/page/65580D7E-B8E8-493E-AA14-F76CCF7C6390/?_encoding=UTF8&store_ref=SB_A0884888320KGSA41G3GO-A033002132O9HCCY0ED23&pd_rd_plhdr=t&aaxitk=427f9b81818c8036a5f305c97c6d49a2&hsa_cr_id=2910836020202&lp_asins=8126520272%2C9351194183%2C8126570962&lp_query=mobile%20smartphones%20under%2030000&lp_slot=desktop-hsa-3psl&aref=aS7gl100ic&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=jogra&content-id=amzn1.sym.bc606c7d-efde-4100-b402-6b6b85a5936f%3Aamzn1.sym.bc606c7d-efde-4100-b402-6b6b85a5936f&pf_rd_p=bc606c7d-efde-4100-b402-6b6b85a5936f&pf_rd_r=C9B0WC6FFZZAZGQTV30C&pd_rd_wg=jBZab&pd_rd_r=5b6cf57e-38d3-43d9-8d1e-aefeb6e36ff5
+                          - link "Learn about Cloud Computing with Wiley" [ref=e1580] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JO6f3DCeRjdWetfPMohqfwEAAAGdWEArrAoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDIgICCBar4j/clv1c_ek-IBAE2ErbezDMXGg1J6s20sZKz0oCBhV1DRgNCt_8SPvqe7tB_B4U9YvvZVC0eprcpwBWCG8mRvOwH9GP79c_b_jo4RbmWqajlLtfQ3Nxsy3CLhCmOGyiQ4np1o9j5kX_eluqeIcsNwNq5Dy84RtTesJ0dl0laiMHMg5eaTQYRWkG33Jr0kJv6wKtLjhMC3bXTw1JRZ5-YFcjctEUdYE7eG148R28kssUwuG3o1_0-zTJnTvwFWLEy0L2JF12qHC_DvmD-Qlf7iCaRw8LUdMtRzJX9tsbNOEhYgDbvxTrJqrjAZF3u-breK4jQDUec_10RyxqSViNZaFX2c1rvWp7I6fr2BE3wQH6T3zhrNqSIUPR9AAgWmCcqzjALozC4ppw5uArKSqlvubMnGnh1gn_wf5h3hNogwY5bLjeoCzDex4lWwyu557ghQxb3IfDIMWyuuyk3szuIbgYBW3POfrdAg1BSOAdwbarB00bbPsgb8Acx37qvuS-7bquCOWis-T4stPZWHmgjGMbiuQKxMtGhxWkFe3rsnPtq4Ubk4Lk9Ub5z9T0ZAIyANV5qXD7T458nGbxjHnIFKyuJHqeeDxunypzyP1lP1ZYr-s6JGPk1-KnLWZhlx-UoNvjwkr7upi2ZkN2c8YYdqAc0WqDizUMAL9fR23MzMBhSODFOQjXpoe9wvDInJKT05iu4MMxqWWGeDArvtoVbRr7J6UPtNlN27h3jmw3d7UhHmMSDyljtankY7505tGFk4-zzGJ55-RTOkbdmby659n3EQdSdAlmqUNL5_yNKZwzpNfusFzfUbVJ3Jphz6NIkmz5GJX88jL5Df6i9E6nKDdqUnR2q5_1-C35lVvRjSuVSdOtk4FHeDMFsfaRBkmzczI7ZTwbcrdJ8RxcNePYeMf0jc3uCwJdYn9xjRGP7jWY8mKg6AR_eecxz5TwnmeuqR4phfnFhFe6ZAeSiKkNFAF9okpAlNiKjdTlvQ8mKx5LCOe3_h6RjiS6CKhLHGD6TKTfilGp8bl3VDW--NPfspQGlyZuIPqA6x5t1-OTifR9GgY8EYcSoIsE8LW89FWFts-ml2vxopgUV5qgg_a1NvSSqoxZYiHYM9DfR1RHOBvlkKZ_3MTQUTRGn0IaUUfVHWWQkRuXsySp8OQwocggqn38T7wyUP__MHKUL5EcGSBHXu_lyslvXSTzMsGj9TPmRZNWgd8a1cPmM77MqlReiIj3oUmRh45bkfyTaMW13B6qPaGe8f6kdzH5BE3COx2DxEsUqCMnI2aurMl7zux6Di1b5H7zH5TNEIiKpF6jo_UJRFmqv0pvprGLssD1vJ6cawEXPYHj8GIC15nrmCxgbiLjPvWyDJcXjCl8O5_Vp6_SbMt-Wtp6-RhijXpsktBrTDoxnD3REeuDMeJWbnYB5OdHTNv3FlwuZLxEvlfN8jgCZaWvD63trEBLwubHBBvlgxcQY4-eZuae6PWaiyfOqp_NcG0zcymVNjEeSfVB3jVk5SIIR0-yaX1JrnLk9pt6xG2-sGTLGq9ZNahAGW67TOsbdqk1i8F6_AU7T32Za-UmcEAgvp7y54DYVhwWJuUe_cica9hyO7fLboSFyTKbYZHI2oPe1TbBfYDdZeZpn31YrJUkTXk0jafT-ZpgjBaeJ_Ar1ODrkRdh5EiOgNPmasj_rB9o8W1kM/https://www.amazon.in/stores/page/65580D7E-B8E8-493E-AA14-F76CCF7C6390/?_encoding=UTF8&store_ref=SB_A0884888320KGSA41G3GO-A033002132O9HCCY0ED23&pd_rd_plhdr=t&aaxitk=427f9b81818c8036a5f305c97c6d49a2&hsa_cr_id=2910836020202&lp_asins=8126520272%2C9351194183%2C8126570962&lp_query=mobile%20smartphones%20under%2030000&lp_slot=desktop-hsa-3psl&aref=aS7gl100ic&ref_=sbx_be_s_3psl_mbd_mb0_hl&pd_rd_w=jogra&content-id=amzn1.sym.bc606c7d-efde-4100-b402-6b6b85a5936f%3Aamzn1.sym.bc606c7d-efde-4100-b402-6b6b85a5936f&pf_rd_p=bc606c7d-efde-4100-b402-6b6b85a5936f&pf_rd_r=C9B0WC6FFZZAZGQTV30C&pd_rd_wg=jBZab&pd_rd_r=5b6cf57e-38d3-43d9-8d1e-aefeb6e36ff5
+                            - generic [ref=e1583]: Learn about Cloud Computing with Wiley
+                - generic [ref=e1585]:
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JKdnmBNbfqOiVSfO3abXFtIAAAGdWEArrQoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDIgICBLH-Bu/clv1c_ek-YBIE3EsbWDn2HOoNS7UCvhhowcsHxmPEq1E_Cl_2KRNWl7TQVAv35x08Vt9BT9u5yxmu6x-4rK2KUryeLEGhRoApzqmPz3vFUnksZIUAvqp3aqKfH43Z8iLj2qHqph7mSw6z30j6UVZJvFLJUinChPhuYgwUqEsHyPyW3zqq_KOqZH9M3POcfDSxIr8hjE2q68yLWBQ7y0byt1nth8mlYiXt6Al-tz89i5SVmBc6VcIQmuKpY8YcJkRzBF2HIgKOcm3eXyv7p3X2oSGt_O9qHZ_Ntiv5W5OC1LK1G7v6rL8gXOrZznw6wk2W6MRS9_gSrASxGnRY5H29XkAhvwDekzLO5rriUFyNgZEtIvSkMLD4hH0jbXfDCBRhM_fCW-s5hadMJoyvzv3jOCZzkib62ZwToYxIEq_Z8Il_CToYollsJHrz7zTXDXe8WsOwk0ZX9SA05Ht22hf3d4oBuKNDlh6lRI8G5MB8s9f-Q1WvI0DiJQ9zeNXDVxLuAAevVD85fr99u1Dd1kEo8pQ4owyNibRfcCxS8i_fBb14Pc0myovl1z2nO5EDUV2JEeu9DzVPTBTMZgE46AItOK6-H_6mf5LIWPKmKNrLqGdO1eGkX36FD6VTBDrb8RdbQAVuJBbFWndgzlVgNh2g83KEnH4y1BvYaiTrVKTxZUaB1XH3YqC6OjYtiYPCFiXT6sErgfvL0d997pXRhv30zQ0nVBqI0LOR5M04KCwzwGjwiLuW5ncuS2X_7k2F5K8A4IuC8b3DxwQVln8CcIgGr-AFJUMAGO3mtI87kFXQY_s7zmCdzl3s1mL2a12ve2qNzJuX09-maF6pMfxTN3rJukvqBjpnd2p46Quc76OdQ0AYnxvb31eFvkyUtP64Bk4YVfNpJY0zbe2WEVmDo9Sen9Q0nijqlbD3prMYVo19HkVLAhoQskdddYsLFDVSMSBkC5bAxj60CVVbdpxLzd9OUC7Vdah8Fm6MgOkjmCykTEj5iiF5EwHQeg8TcZrPY9BwlfJEUhC3tcGI5hNAa7zN-Vebj9GsUld4lP9HEU-8Xz7Kadg22xbsuwD1yWwzVVnVoXzarmlgNcu_D1QnatUY1gX2YCNy1rbuecdH-hIxy-VUx_6QA_72eP6xhbIG-4aYOZoz9EEgXI-KQ0BVannDlVcp2VPtw5UPRgSE0THBhLiwimHQnSlHGyBdLh6HEM62hB1BwlSJ1jIeTbYJaIVwQbfGOWyAEmU8KZeCIQNJXuEmT58Ln838aEn0PxxlQNIWRGzmQA2RpRofIYBy_naeo_OBwcrjOsKM-l49sy5EoALOvAh9nVCDnFtcl_z9iQKtItksSZTNKBFA2DkFSys7G428kSvS8NEg4cEyMqjhIP8KVrVDOLyRs0DXvt1_zOPAqSkifOjq6ki-sbB5UrPSiw8JYM7KOR4YXJblLAThaV3AjMIxC_kUZbwGKnn72XSUO2yJBqSpizyHjnmOmFhmuGp_97jSbtm0HMJqG3-g47eW1TbFHZQ4GgMYhnx2peTruWfcqH1JLCQEm3EJujJXDcYBVH6tZQJOTioHf7q-Iuyab4EFnactmV4FR3pxLMnN_6Ay4nmYQOLU7MzDX2ILyqOXXcCUlO4DDWUwtKgYQRFzR1clJYoCeIJ0vEJctnMsPJkWwAEr4uHvLp7LwWdndLpH8nug/https://www.amazon.in/stores/page/54E204D9-3A78-4117-A748-A313204385D1/?_encoding=UTF8&store_ref=SB_A0889963QDYU7ZQ5LY7I-A07977921KQNPY5GVIITW&pd_rd_plhdr=t&aaxitk=a3aa7cbc8a879399ebd262e08e16c72f&hsa_cr_id=0&lp_asins=B07CXW5FWN%2CB0FP28F1V7%2CB0CCJQSTWJ&lp_query=mobile%20smartphones%20under%2030000&lp_slot=desktop-hsa-3psl&aref=73GB0cfv46&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=jogra&content-id=amzn1.sym.bc606c7d-efde-4100-b402-6b6b85a5936f%3Aamzn1.sym.bc606c7d-efde-4100-b402-6b6b85a5936f&pf_rd_p=bc606c7d-efde-4100-b402-6b6b85a5936f&pf_rd_r=C9B0WC6FFZZAZGQTV30C&pd_rd_wg=jBZab&pd_rd_r=5b6cf57e-38d3-43d9-8d1e-aefeb6e36ff5
+                      - link "Beetel" [ref=e1586] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JKdnmBNbfqOiVSfO3abXFtIAAAGdWEArrQoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDIgICBLH-Bu/clv1c_ek-YBIE3EsbWDn2HOoNS7UCvhhowcsHxmPEq1E_Cl_2KRNWl7TQVAv35x08Vt9BT9u5yxmu6x-4rK2KUryeLEGhRoApzqmPz3vFUnksZIUAvqp3aqKfH43Z8iLj2qHqph7mSw6z30j6UVZJvFLJUinChPhuYgwUqEsHyPyW3zqq_KOqZH9M3POcfDSxIr8hjE2q68yLWBQ7y0byt1nth8mlYiXt6Al-tz89i5SVmBc6VcIQmuKpY8YcJkRzBF2HIgKOcm3eXyv7p3X2oSGt_O9qHZ_Ntiv5W5OC1LK1G7v6rL8gXOrZznw6wk2W6MRS9_gSrASxGnRY5H29XkAhvwDekzLO5rriUFyNgZEtIvSkMLD4hH0jbXfDCBRhM_fCW-s5hadMJoyvzv3jOCZzkib62ZwToYxIEq_Z8Il_CToYollsJHrz7zTXDXe8WsOwk0ZX9SA05Ht22hf3d4oBuKNDlh6lRI8G5MB8s9f-Q1WvI0DiJQ9zeNXDVxLuAAevVD85fr99u1Dd1kEo8pQ4owyNibRfcCxS8i_fBb14Pc0myovl1z2nO5EDUV2JEeu9DzVPTBTMZgE46AItOK6-H_6mf5LIWPKmKNrLqGdO1eGkX36FD6VTBDrb8RdbQAVuJBbFWndgzlVgNh2g83KEnH4y1BvYaiTrVKTxZUaB1XH3YqC6OjYtiYPCFiXT6sErgfvL0d997pXRhv30zQ0nVBqI0LOR5M04KCwzwGjwiLuW5ncuS2X_7k2F5K8A4IuC8b3DxwQVln8CcIgGr-AFJUMAGO3mtI87kFXQY_s7zmCdzl3s1mL2a12ve2qNzJuX09-maF6pMfxTN3rJukvqBjpnd2p46Quc76OdQ0AYnxvb31eFvkyUtP64Bk4YVfNpJY0zbe2WEVmDo9Sen9Q0nijqlbD3prMYVo19HkVLAhoQskdddYsLFDVSMSBkC5bAxj60CVVbdpxLzd9OUC7Vdah8Fm6MgOkjmCykTEj5iiF5EwHQeg8TcZrPY9BwlfJEUhC3tcGI5hNAa7zN-Vebj9GsUld4lP9HEU-8Xz7Kadg22xbsuwD1yWwzVVnVoXzarmlgNcu_D1QnatUY1gX2YCNy1rbuecdH-hIxy-VUx_6QA_72eP6xhbIG-4aYOZoz9EEgXI-KQ0BVannDlVcp2VPtw5UPRgSE0THBhLiwimHQnSlHGyBdLh6HEM62hB1BwlSJ1jIeTbYJaIVwQbfGOWyAEmU8KZeCIQNJXuEmT58Ln838aEn0PxxlQNIWRGzmQA2RpRofIYBy_naeo_OBwcrjOsKM-l49sy5EoALOvAh9nVCDnFtcl_z9iQKtItksSZTNKBFA2DkFSys7G428kSvS8NEg4cEyMqjhIP8KVrVDOLyRs0DXvt1_zOPAqSkifOjq6ki-sbB5UrPSiw8JYM7KOR4YXJblLAThaV3AjMIxC_kUZbwGKnn72XSUO2yJBqSpizyHjnmOmFhmuGp_97jSbtm0HMJqG3-g47eW1TbFHZQ4GgMYhnx2peTruWfcqH1JLCQEm3EJujJXDcYBVH6tZQJOTioHf7q-Iuyab4EFnactmV4FR3pxLMnN_6Ay4nmYQOLU7MzDX2ILyqOXXcCUlO4DDWUwtKgYQRFzR1clJYoCeIJ0vEJctnMsPJkWwAEr4uHvLp7LwWdndLpH8nug/https://www.amazon.in/stores/page/54E204D9-3A78-4117-A748-A313204385D1/?_encoding=UTF8&store_ref=SB_A0889963QDYU7ZQ5LY7I-A07977921KQNPY5GVIITW&pd_rd_plhdr=t&aaxitk=a3aa7cbc8a879399ebd262e08e16c72f&hsa_cr_id=0&lp_asins=B07CXW5FWN%2CB0FP28F1V7%2CB0CCJQSTWJ&lp_query=mobile%20smartphones%20under%2030000&lp_slot=desktop-hsa-3psl&aref=73GB0cfv46&ref_=sbx_be_s_3psl_mbd_mb1_ls&pd_rd_w=jogra&content-id=amzn1.sym.bc606c7d-efde-4100-b402-6b6b85a5936f%3Aamzn1.sym.bc606c7d-efde-4100-b402-6b6b85a5936f&pf_rd_p=bc606c7d-efde-4100-b402-6b6b85a5936f&pf_rd_r=C9B0WC6FFZZAZGQTV30C&pd_rd_wg=jBZab&pd_rd_r=5b6cf57e-38d3-43d9-8d1e-aefeb6e36ff5
+                        - img "Beetel" [ref=e1587]
+                      - generic [ref=e1589]:
+                        - generic [ref=e1590]:
+                          - link [ref=e1591] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JKdnmBNbfqOiVSfO3abXFtIAAAGdWEArrQoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDIgICBLH-Bu/clv1c_ek-YBIE3EsbWDn2HOoNS7UCvhhowcsHxmPEq1E_Cl_2KRNWl7TQVAv35x08Vt9BT9u5yxmu6x-4rK2KUryeLEGhRoApzqmPz3vFUnksZIUAvqp3aqKfH43Z8iLj2qHqph7mSw6z30j6UVZJvFLJUinChPhuYgwUqEsHyPyW3zqq_KOqZH9M3POcfDSxIr8hjE2q68yLWBQ7y0byt1nth8mlYiXt6Al-tz89i5SVmBc6VcIQmuKpY8YcJkRzBF2HIgKOcm3eXyv7p3X2oSGt_O9qHZ_Ntiv5W5OC1LK1G7v6rL8gXOrZznw6wk2W6MRS9_gSrASxGnRY5H29XkAhvwDekzLO5rriUFyNgZEtIvSkMLD4hH0jbXfDCBRhM_fCW-s5hadMJoyvzv3jOCZzkib62ZwToYxIEq_Z8Il_CToYollsJHrz7zTXDXe8WsOwk0ZX9SA05Ht22hf3d4oBuKNDlh6lRI8G5MB8s9f-Q1WvI0DiJQ9zeNXDVxLuAAevVD85fr99u1Dd1kEo8pQ4owyNibRfcCxS8i_fBb14Pc0myovl1z2nO5EDUV2JEeu9DzVPTBTMZgE46AItOK6-H_6mf5LIWPKmKNrLqGdO1eGkX36FD6VTBDrb8RdbQAVuJBbFWndgzlVgNh2g83KEnH4y1BvYaiTrVKTxZUaB1XH3YqC6OjYtiYPCFiXT6sErgfvL0d997pXRhv30zQ0nVBqI0LOR5M04KCwzwGjwiLuW5ncuS2X_7k2F5K8A4IuC8b3DxwQVln8CcIgGr-AFJUMAGO3mtI87kFXQY_s7zmCdzl3s1mL2a12ve2qNzJuX09-maF6pMfxTN3rJukvqBjpnd2p46Quc76OdQ0AYnxvb31eFvkyUtP64Bk4YVfNpJY0zbe2WEVmDo9Sen9Q0nijqlbD3prMYVo19HkVLAhoQskdddYsLFDVSMSBkC5bAxj60CVVbdpxLzd9OUC7Vdah8Fm6MgOkjmCykTEj5iiF5EwHQeg8TcZrPY9BwlfJEUhC3tcGI5hNAa7zN-Vebj9GsUld4lP9HEU-8Xz7Kadg22xbsuwD1yWwzVVnVoXzarmlgNcu_D1QnatUY1gX2YCNy1rbuecdH-hIxy-VUx_6QA_72eP6xhbIG-4aYOZoz9EEgXI-KQ0BVannDlVcp2VPtw5UPRgSE0THBhLiwimHQnSlHGyBdLh6HEM62hB1BwlSJ1jIeTbYJaIVwQbfGOWyAEmU8KZeCIQNJXuEmT58Ln838aEn0PxxlQNIWRGzmQA2RpRofIYBy_naeo_OBwcrjOsKM-l49sy5EoALOvAh9nVCDnFtcl_z9iQKtItksSZTNKBFA2DkFSys7G428kSvS8NEg4cEyMqjhIP8KVrVDOLyRs0DXvt1_zOPAqSkifOjq6ki-sbB5UrPSiw8JYM7KOR4YXJblLAThaV3AjMIxC_kUZbwGKnn72XSUO2yJBqSpizyHjnmOmFhmuGp_97jSbtm0HMJqG3-g47eW1TbFHZQ4GgMYhnx2peTruWfcqH1JLCQEm3EJujJXDcYBVH6tZQJOTioHf7q-Iuyab4EFnactmV4FR3pxLMnN_6Ay4nmYQOLU7MzDX2ILyqOXXcCUlO4DDWUwtKgYQRFzR1clJYoCeIJ0vEJctnMsPJkWwAEr4uHvLp7LwWdndLpH8nug/https://www.amazon.in/stores/page/54E204D9-3A78-4117-A748-A313204385D1/?_encoding=UTF8&store_ref=SB_A0889963QDYU7ZQ5LY7I-A07977921KQNPY5GVIITW&pd_rd_plhdr=t&aaxitk=a3aa7cbc8a879399ebd262e08e16c72f&hsa_cr_id=0&lp_asins=B07CXW5FWN%2CB0FP28F1V7%2CB0CCJQSTWJ&lp_query=mobile%20smartphones%20under%2030000&lp_slot=desktop-hsa-3psl&aref=73GB0cfv46&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=jogra&content-id=amzn1.sym.bc606c7d-efde-4100-b402-6b6b85a5936f%3Aamzn1.sym.bc606c7d-efde-4100-b402-6b6b85a5936f&pf_rd_p=bc606c7d-efde-4100-b402-6b6b85a5936f&pf_rd_r=C9B0WC6FFZZAZGQTV30C&pd_rd_wg=jBZab&pd_rd_r=5b6cf57e-38d3-43d9-8d1e-aefeb6e36ff5
+                          - link "Beetel" [ref=e1592] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JKdnmBNbfqOiVSfO3abXFtIAAAGdWEArrQoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDIgICBLH-Bu/clv1c_ek-YBIE3EsbWDn2HOoNS7UCvhhowcsHxmPEq1E_Cl_2KRNWl7TQVAv35x08Vt9BT9u5yxmu6x-4rK2KUryeLEGhRoApzqmPz3vFUnksZIUAvqp3aqKfH43Z8iLj2qHqph7mSw6z30j6UVZJvFLJUinChPhuYgwUqEsHyPyW3zqq_KOqZH9M3POcfDSxIr8hjE2q68yLWBQ7y0byt1nth8mlYiXt6Al-tz89i5SVmBc6VcIQmuKpY8YcJkRzBF2HIgKOcm3eXyv7p3X2oSGt_O9qHZ_Ntiv5W5OC1LK1G7v6rL8gXOrZznw6wk2W6MRS9_gSrASxGnRY5H29XkAhvwDekzLO5rriUFyNgZEtIvSkMLD4hH0jbXfDCBRhM_fCW-s5hadMJoyvzv3jOCZzkib62ZwToYxIEq_Z8Il_CToYollsJHrz7zTXDXe8WsOwk0ZX9SA05Ht22hf3d4oBuKNDlh6lRI8G5MB8s9f-Q1WvI0DiJQ9zeNXDVxLuAAevVD85fr99u1Dd1kEo8pQ4owyNibRfcCxS8i_fBb14Pc0myovl1z2nO5EDUV2JEeu9DzVPTBTMZgE46AItOK6-H_6mf5LIWPKmKNrLqGdO1eGkX36FD6VTBDrb8RdbQAVuJBbFWndgzlVgNh2g83KEnH4y1BvYaiTrVKTxZUaB1XH3YqC6OjYtiYPCFiXT6sErgfvL0d997pXRhv30zQ0nVBqI0LOR5M04KCwzwGjwiLuW5ncuS2X_7k2F5K8A4IuC8b3DxwQVln8CcIgGr-AFJUMAGO3mtI87kFXQY_s7zmCdzl3s1mL2a12ve2qNzJuX09-maF6pMfxTN3rJukvqBjpnd2p46Quc76OdQ0AYnxvb31eFvkyUtP64Bk4YVfNpJY0zbe2WEVmDo9Sen9Q0nijqlbD3prMYVo19HkVLAhoQskdddYsLFDVSMSBkC5bAxj60CVVbdpxLzd9OUC7Vdah8Fm6MgOkjmCykTEj5iiF5EwHQeg8TcZrPY9BwlfJEUhC3tcGI5hNAa7zN-Vebj9GsUld4lP9HEU-8Xz7Kadg22xbsuwD1yWwzVVnVoXzarmlgNcu_D1QnatUY1gX2YCNy1rbuecdH-hIxy-VUx_6QA_72eP6xhbIG-4aYOZoz9EEgXI-KQ0BVannDlVcp2VPtw5UPRgSE0THBhLiwimHQnSlHGyBdLh6HEM62hB1BwlSJ1jIeTbYJaIVwQbfGOWyAEmU8KZeCIQNJXuEmT58Ln838aEn0PxxlQNIWRGzmQA2RpRofIYBy_naeo_OBwcrjOsKM-l49sy5EoALOvAh9nVCDnFtcl_z9iQKtItksSZTNKBFA2DkFSys7G428kSvS8NEg4cEyMqjhIP8KVrVDOLyRs0DXvt1_zOPAqSkifOjq6ki-sbB5UrPSiw8JYM7KOR4YXJblLAThaV3AjMIxC_kUZbwGKnn72XSUO2yJBqSpizyHjnmOmFhmuGp_97jSbtm0HMJqG3-g47eW1TbFHZQ4GgMYhnx2peTruWfcqH1JLCQEm3EJujJXDcYBVH6tZQJOTioHf7q-Iuyab4EFnactmV4FR3pxLMnN_6Ay4nmYQOLU7MzDX2ILyqOXXcCUlO4DDWUwtKgYQRFzR1clJYoCeIJ0vEJctnMsPJkWwAEr4uHvLp7LwWdndLpH8nug/https://www.amazon.in/stores/page/54E204D9-3A78-4117-A748-A313204385D1/?_encoding=UTF8&store_ref=SB_A0889963QDYU7ZQ5LY7I-A07977921KQNPY5GVIITW&pd_rd_plhdr=t&aaxitk=a3aa7cbc8a879399ebd262e08e16c72f&hsa_cr_id=0&lp_asins=B07CXW5FWN%2CB0FP28F1V7%2CB0CCJQSTWJ&lp_query=mobile%20smartphones%20under%2030000&lp_slot=desktop-hsa-3psl&aref=73GB0cfv46&ref_=sbx_be_s_3psl_mbd_mb1_logo&pd_rd_w=jogra&content-id=amzn1.sym.bc606c7d-efde-4100-b402-6b6b85a5936f%3Aamzn1.sym.bc606c7d-efde-4100-b402-6b6b85a5936f&pf_rd_p=bc606c7d-efde-4100-b402-6b6b85a5936f&pf_rd_r=C9B0WC6FFZZAZGQTV30C&pd_rd_wg=jBZab&pd_rd_r=5b6cf57e-38d3-43d9-8d1e-aefeb6e36ff5
+                            - img "Beetel" [ref=e1594]
+                        - generic [ref=e1595]:
+                          - link [ref=e1596] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JKdnmBNbfqOiVSfO3abXFtIAAAGdWEArrQoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDIgICBLH-Bu/clv1c_ek-YBIE3EsbWDn2HOoNS7UCvhhowcsHxmPEq1E_Cl_2KRNWl7TQVAv35x08Vt9BT9u5yxmu6x-4rK2KUryeLEGhRoApzqmPz3vFUnksZIUAvqp3aqKfH43Z8iLj2qHqph7mSw6z30j6UVZJvFLJUinChPhuYgwUqEsHyPyW3zqq_KOqZH9M3POcfDSxIr8hjE2q68yLWBQ7y0byt1nth8mlYiXt6Al-tz89i5SVmBc6VcIQmuKpY8YcJkRzBF2HIgKOcm3eXyv7p3X2oSGt_O9qHZ_Ntiv5W5OC1LK1G7v6rL8gXOrZznw6wk2W6MRS9_gSrASxGnRY5H29XkAhvwDekzLO5rriUFyNgZEtIvSkMLD4hH0jbXfDCBRhM_fCW-s5hadMJoyvzv3jOCZzkib62ZwToYxIEq_Z8Il_CToYollsJHrz7zTXDXe8WsOwk0ZX9SA05Ht22hf3d4oBuKNDlh6lRI8G5MB8s9f-Q1WvI0DiJQ9zeNXDVxLuAAevVD85fr99u1Dd1kEo8pQ4owyNibRfcCxS8i_fBb14Pc0myovl1z2nO5EDUV2JEeu9DzVPTBTMZgE46AItOK6-H_6mf5LIWPKmKNrLqGdO1eGkX36FD6VTBDrb8RdbQAVuJBbFWndgzlVgNh2g83KEnH4y1BvYaiTrVKTxZUaB1XH3YqC6OjYtiYPCFiXT6sErgfvL0d997pXRhv30zQ0nVBqI0LOR5M04KCwzwGjwiLuW5ncuS2X_7k2F5K8A4IuC8b3DxwQVln8CcIgGr-AFJUMAGO3mtI87kFXQY_s7zmCdzl3s1mL2a12ve2qNzJuX09-maF6pMfxTN3rJukvqBjpnd2p46Quc76OdQ0AYnxvb31eFvkyUtP64Bk4YVfNpJY0zbe2WEVmDo9Sen9Q0nijqlbD3prMYVo19HkVLAhoQskdddYsLFDVSMSBkC5bAxj60CVVbdpxLzd9OUC7Vdah8Fm6MgOkjmCykTEj5iiF5EwHQeg8TcZrPY9BwlfJEUhC3tcGI5hNAa7zN-Vebj9GsUld4lP9HEU-8Xz7Kadg22xbsuwD1yWwzVVnVoXzarmlgNcu_D1QnatUY1gX2YCNy1rbuecdH-hIxy-VUx_6QA_72eP6xhbIG-4aYOZoz9EEgXI-KQ0BVannDlVcp2VPtw5UPRgSE0THBhLiwimHQnSlHGyBdLh6HEM62hB1BwlSJ1jIeTbYJaIVwQbfGOWyAEmU8KZeCIQNJXuEmT58Ln838aEn0PxxlQNIWRGzmQA2RpRofIYBy_naeo_OBwcrjOsKM-l49sy5EoALOvAh9nVCDnFtcl_z9iQKtItksSZTNKBFA2DkFSys7G428kSvS8NEg4cEyMqjhIP8KVrVDOLyRs0DXvt1_zOPAqSkifOjq6ki-sbB5UrPSiw8JYM7KOR4YXJblLAThaV3AjMIxC_kUZbwGKnn72XSUO2yJBqSpizyHjnmOmFhmuGp_97jSbtm0HMJqG3-g47eW1TbFHZQ4GgMYhnx2peTruWfcqH1JLCQEm3EJujJXDcYBVH6tZQJOTioHf7q-Iuyab4EFnactmV4FR3pxLMnN_6Ay4nmYQOLU7MzDX2ILyqOXXcCUlO4DDWUwtKgYQRFzR1clJYoCeIJ0vEJctnMsPJkWwAEr4uHvLp7LwWdndLpH8nug/https://www.amazon.in/stores/page/54E204D9-3A78-4117-A748-A313204385D1/?_encoding=UTF8&store_ref=SB_A0889963QDYU7ZQ5LY7I-A07977921KQNPY5GVIITW&pd_rd_plhdr=t&aaxitk=a3aa7cbc8a879399ebd262e08e16c72f&hsa_cr_id=0&lp_asins=B07CXW5FWN%2CB0FP28F1V7%2CB0CCJQSTWJ&lp_query=mobile%20smartphones%20under%2030000&lp_slot=desktop-hsa-3psl&aref=73GB0cfv46&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=jogra&content-id=amzn1.sym.bc606c7d-efde-4100-b402-6b6b85a5936f%3Aamzn1.sym.bc606c7d-efde-4100-b402-6b6b85a5936f&pf_rd_p=bc606c7d-efde-4100-b402-6b6b85a5936f&pf_rd_r=C9B0WC6FFZZAZGQTV30C&pd_rd_wg=jBZab&pd_rd_r=5b6cf57e-38d3-43d9-8d1e-aefeb6e36ff5
+                          - link "Your Voice, Your Vision, Your Security" [ref=e1597] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JKdnmBNbfqOiVSfO3abXFtIAAAGdWEArrQoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDIgICBLH-Bu/clv1c_ek-YBIE3EsbWDn2HOoNS7UCvhhowcsHxmPEq1E_Cl_2KRNWl7TQVAv35x08Vt9BT9u5yxmu6x-4rK2KUryeLEGhRoApzqmPz3vFUnksZIUAvqp3aqKfH43Z8iLj2qHqph7mSw6z30j6UVZJvFLJUinChPhuYgwUqEsHyPyW3zqq_KOqZH9M3POcfDSxIr8hjE2q68yLWBQ7y0byt1nth8mlYiXt6Al-tz89i5SVmBc6VcIQmuKpY8YcJkRzBF2HIgKOcm3eXyv7p3X2oSGt_O9qHZ_Ntiv5W5OC1LK1G7v6rL8gXOrZznw6wk2W6MRS9_gSrASxGnRY5H29XkAhvwDekzLO5rriUFyNgZEtIvSkMLD4hH0jbXfDCBRhM_fCW-s5hadMJoyvzv3jOCZzkib62ZwToYxIEq_Z8Il_CToYollsJHrz7zTXDXe8WsOwk0ZX9SA05Ht22hf3d4oBuKNDlh6lRI8G5MB8s9f-Q1WvI0DiJQ9zeNXDVxLuAAevVD85fr99u1Dd1kEo8pQ4owyNibRfcCxS8i_fBb14Pc0myovl1z2nO5EDUV2JEeu9DzVPTBTMZgE46AItOK6-H_6mf5LIWPKmKNrLqGdO1eGkX36FD6VTBDrb8RdbQAVuJBbFWndgzlVgNh2g83KEnH4y1BvYaiTrVKTxZUaB1XH3YqC6OjYtiYPCFiXT6sErgfvL0d997pXRhv30zQ0nVBqI0LOR5M04KCwzwGjwiLuW5ncuS2X_7k2F5K8A4IuC8b3DxwQVln8CcIgGr-AFJUMAGO3mtI87kFXQY_s7zmCdzl3s1mL2a12ve2qNzJuX09-maF6pMfxTN3rJukvqBjpnd2p46Quc76OdQ0AYnxvb31eFvkyUtP64Bk4YVfNpJY0zbe2WEVmDo9Sen9Q0nijqlbD3prMYVo19HkVLAhoQskdddYsLFDVSMSBkC5bAxj60CVVbdpxLzd9OUC7Vdah8Fm6MgOkjmCykTEj5iiF5EwHQeg8TcZrPY9BwlfJEUhC3tcGI5hNAa7zN-Vebj9GsUld4lP9HEU-8Xz7Kadg22xbsuwD1yWwzVVnVoXzarmlgNcu_D1QnatUY1gX2YCNy1rbuecdH-hIxy-VUx_6QA_72eP6xhbIG-4aYOZoz9EEgXI-KQ0BVannDlVcp2VPtw5UPRgSE0THBhLiwimHQnSlHGyBdLh6HEM62hB1BwlSJ1jIeTbYJaIVwQbfGOWyAEmU8KZeCIQNJXuEmT58Ln838aEn0PxxlQNIWRGzmQA2RpRofIYBy_naeo_OBwcrjOsKM-l49sy5EoALOvAh9nVCDnFtcl_z9iQKtItksSZTNKBFA2DkFSys7G428kSvS8NEg4cEyMqjhIP8KVrVDOLyRs0DXvt1_zOPAqSkifOjq6ki-sbB5UrPSiw8JYM7KOR4YXJblLAThaV3AjMIxC_kUZbwGKnn72XSUO2yJBqSpizyHjnmOmFhmuGp_97jSbtm0HMJqG3-g47eW1TbFHZQ4GgMYhnx2peTruWfcqH1JLCQEm3EJujJXDcYBVH6tZQJOTioHf7q-Iuyab4EFnactmV4FR3pxLMnN_6Ay4nmYQOLU7MzDX2ILyqOXXcCUlO4DDWUwtKgYQRFzR1clJYoCeIJ0vEJctnMsPJkWwAEr4uHvLp7LwWdndLpH8nug/https://www.amazon.in/stores/page/54E204D9-3A78-4117-A748-A313204385D1/?_encoding=UTF8&store_ref=SB_A0889963QDYU7ZQ5LY7I-A07977921KQNPY5GVIITW&pd_rd_plhdr=t&aaxitk=a3aa7cbc8a879399ebd262e08e16c72f&hsa_cr_id=0&lp_asins=B07CXW5FWN%2CB0FP28F1V7%2CB0CCJQSTWJ&lp_query=mobile%20smartphones%20under%2030000&lp_slot=desktop-hsa-3psl&aref=73GB0cfv46&ref_=sbx_be_s_3psl_mbd_mb1_hl&pd_rd_w=jogra&content-id=amzn1.sym.bc606c7d-efde-4100-b402-6b6b85a5936f%3Aamzn1.sym.bc606c7d-efde-4100-b402-6b6b85a5936f&pf_rd_p=bc606c7d-efde-4100-b402-6b6b85a5936f&pf_rd_r=C9B0WC6FFZZAZGQTV30C&pd_rd_wg=jBZab&pd_rd_r=5b6cf57e-38d3-43d9-8d1e-aefeb6e36ff5
+                            - generic [ref=e1600]: Your Voice, Your Vision, Your Security
+          - generic [ref=e1606]:
+            - heading "Need help?" [level=2] [ref=e1609]
+            - generic [ref=e1610]:
+              - link "Visit the help section" [ref=e1611] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=201889520
+              - text: or
+              - link "contact us" [ref=e1612] [cursor=pointer]:
+                - /url: /gp/help/customer/contact-us
+          - generic [ref=e1615]:
+            - iframe [ref=e1616]:
+              - generic [ref=f16e3]:
+                - generic [ref=f16e4]: Sponsored Ad. Product image. DR VAKU® 45W Samsung Fast Charger Type C PD GaN Travel 45 Watt Adapter for Samsung Galaxy S25 Ultra/S25/S24 Ultra/S24/S23/S23 Ultra/S22 Ultra/Z Fold6/Flip/Tab S10 Ultra/S9 Fe/A9 Plus/A8 997.98 Shop now
+                - link "Sponsored Ad. Product image. DR VAKU® 45W Samsung Fast Charger Type C PD GaN Travel 45 Watt Adapter for Samsung Galaxy S25 Ultra/S25/S24 Ultra/S24/S23/S23 Ultra/S22 Ultra/Z Fold6/Flip/Tab S10 Ultra/S9 Fe/A9 Plus/A8 997.98 Shop now" [ref=f16e7] [cursor=pointer]:
+                  - /url: https://aax-eu-zaz.amazon.in/x/c/RPhcdHp9a3PbnT33yBLbhHAAAAGdWEArjAoAAAH_AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICCJ5RfJ/clv1c_ek-ggoH3LcTCTRHuGS0gAOmVniAGYPPZWNmeuOWBO55XQntI4af-QPB0X7jgzKixDXFuinJcBQJWyv2VAEznbzQ3XHX7ypZv26r1rtbtjI0Wv-Bevkbnhew6onm2zLul671K4f5fiPO8wAN2Ot9qG1FdqNHMm_3a6kPzKQQ1SNw9LuoKXdDuTTix1LcpAeTMCDx4Dmc-rynfxNTlv3h5YuubFvKVAob0NTgzbYTkJ3AgAsgcYY-Vc6KUoiFIvOqp1TPASAG36Qb5UUcgoGYVUVj5c5gI80B78j4xjhZ_AW3mVFnRCK1tm74siQLThKaae7_00MYoE1plj06MSRKhc7ixxwq0b8IkIZgndd6aZKWzZIb5LG-wS6nqGvXOvSfghazIyNkZu2HrGG7wN3cim-P42W7JlP5f5fdpCBjk-fYeOOvAOGvIhG3E8lQE4JyYosYNog3h4LzJXGKoJRfYPAL16TFWEvhjw-abFHKWx7QXJIRJhQnXV_4INU-CfbZp_wlHjtag4FcCyqYSaY28y413Vj7YUhRbHNdAIrTvPNjAz-my6yItzCBgOk-6k40U85iuRPa4Te3gDB40-ockWF_WCBoDh9taWO3PjemRqVEh855QqjQa3h84AlHeUeT52aGn6NtZJsJM_NJS1E6G5mGf9XZ9H4BFFDq9xy1ZPe3_lMUy5E012BWlNtkgk2yNyFoLptq43eHzLCiv-_RQSSJSZ0SxK-gZDbuEpR3BNNylD-5XCWdiSKi06z89cIq77L7_kBpLZHfO0_5p8--gmth_7oDhNlW6kE5b-IBJLO3hI3vqvw8BI6SBihlXfkB88Eb_lHCfrABlwpqT7gwBGFG3IY8H7F6ptr-794rWAUnze7zBGb3GiG5K3nSzpB_6gXM1GkFRPiq0c8RV8huwZ3au3QEEgEXuHwZEPG_U7fYEgbpY11zQ3aYq-nmiW1V46er58m1ReSEkGTFdtSptSRlRyY6GEEKphQ-wjbXomQ43vY2dVgNrsVB8UZuhWY9TVuvvyoA5P8L3MFBwujT2gx228-q8urlZVwZg0338vL8Wlp3zKmSSIuST9nT0wcLD32Ugr2MZ48fIswl85N06AHU2zL3USn490l5leMBTr9dvrspM4EjhiOfeaKOU0AI/http://www.amazon.in/dp/B0FKGQKYCY/ref=syn_sd_onsite_desktop_0?ie=UTF8&psc=1&pd_rd_plhdr=t&aref=fnrTOJ8EiJ
+                - generic [ref=f16e8]:
+                  - generic [ref=f16e11]: Power Up Fast with 45W Supercharger
+                  - img "Product image" [ref=f16e15]
+            - button "Leave feedback on Sponsored advertisement" [ref=e1618] [cursor=pointer]:
+              - generic [ref=e1619]: Sponsored
+        - link "Go back to filtering menu" [ref=e1621] [cursor=pointer]:
+          - /url: "#s-skipLinkTargetForFilterOptions"
+      - dialog "Filters" [ref=e1622]:
+        - generic [ref=e1623]:
+          - link "Skip to main search results" [ref=e1624] [cursor=pointer]:
+            - /url: "#s-skipLinkTargetForMainSearchResults"
+          - generic [ref=e1626]:
+            - generic [ref=e1630]:
+              - group "Eligible for Free Delivery" [ref=e1631]:
+                - heading "Eligible for Free Delivery" [level=2] [ref=e1632]
+                - list "Eligible for Free Delivery" [ref=e1633]:
+                  - listitem [ref=e1634]:
+                    - link "Apply the filter Free Shipping to narrow results" [ref=e1636] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_free_shipping_eligible%3A205563695031&s=date-desc-rank&dc&qid=1775302093&rnid=205563694031&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AqLwgEpskvNM1hPqBTOwqIbxT2XrwTPviNgpBaOufnSg
+                      - checkbox [ref=e1639]
+                      - text: Free Shipping
+                      - generic [ref=e1641]: Get FREE Shipping on eligible orders shipped by Amazon
+              - group "Brands" [ref=e1642]:
+                - heading "Brands" [level=2] [ref=e1643]
+                - generic "Brands" [ref=e1644]:
+                  - link "Clear" [ref=e1645] [cursor=pointer]:
+                    - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_n_g-1003492455111%3A81332994031&s=date-desc-rank&dc&qid=1775302093&ref=sr_ex_p_123_0&ds=v1%3ADAOp3G0%2Bhl9BS5CAwoAYUjo%2BNSmQ7HKF4KbCxCoQvu4
+                    - text: Clear
+                - list "Brands" [ref=e1647]:
+                  - listitem [ref=e1648]:
+                    - link "Remove the filter Samsung to expand results" [ref=e1650] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_n_g-1003492455111%3A81332994031&s=date-desc-rank&dc&qid=1775302093&rnid=91049095031&ref=sr_nr_p_123_1&ds=v1%3ADLwA3QxFQ1OJ0IgmOj3bZNyM3kt5sDo8IuE%2Fc59kXgo
+                      - checkbox [checked] [ref=e1653]
+                      - text: Samsung
+                  - listitem [ref=e1655]:
+                    - link "Apply the filter Motorola to narrow results" [ref=e1657] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A146762%257C46655%2Cp_n_g-1003492455111%3A81332994031&s=date-desc-rank&dc&qid=1775302093&rnid=91049095031&ref=sr_nr_p_123_2&ds=v1%3AWKoOEEnzzpEOhE0A2tiwYLRIyDMA3hhiHb1YcC5EAFw
+                      - checkbox [ref=e1660]
+                      - text: Motorola
+                  - listitem [ref=e1662]:
+                    - link "Apply the filter OPPO to narrow results" [ref=e1664] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%257C559198%2Cp_n_g-1003492455111%3A81332994031&s=date-desc-rank&dc&qid=1775302093&rnid=91049095031&ref=sr_nr_p_123_3&ds=v1%3AggUG8faglOMjmt5Qqvz%2BHoutw4yzJiKv6rdbCAtpUQ8
+                      - checkbox [ref=e1667]
+                      - text: OPPO
+                  - listitem [ref=e1669]:
+                    - link "Apply the filter Redmi to narrow results" [ref=e1671] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A339703%257C46655%2Cp_n_g-1003492455111%3A81332994031&s=date-desc-rank&dc&qid=1775302093&rnid=91049095031&ref=sr_nr_p_123_4&ds=v1%3AOdeL8bxsbQOxkdHvnCLc%2BZwapuCqb%2FuVXEUJ9amvZrQ
+                      - checkbox [ref=e1674]
+                      - text: Redmi
+              - group [ref=e1676]:
+                - generic [ref=e1677]:
+                  - generic [ref=e1678]: Price
+                  - generic [ref=e1681]:
+                    - generic [ref=e1682]:
+                      - generic [ref=e1683]: ₹14,900
+                      - generic [ref=e1684]: –
+                      - generic [ref=e1685]: ₹28,800+
+                    - generic [ref=e1687]:
+                      - generic:
+                        - slider "Minimum price": "0"
+                      - generic [ref=e1688]:
+                        - slider "Maximum price": "116"
+                - list [ref=e1689]:
+                  - listitem [ref=e1690]:
+                    - link "Up to ₹28,000" [ref=e1692] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_36%3A-2800000&s=date-desc-rank&dc&qid=1775302093&rnid=1318502031&ref=sr_nr_p_36_1&ds=v1%3AQewo355C35T43CCZBSs1HJiJZYgnbzYTOI8hElSg75U
+                  - listitem [ref=e1693]:
+                    - link "Over ₹28,000" [ref=e1695] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_36%3A2800000-&s=date-desc-rank&dc&qid=1775302093&rnid=1318502031&ref=sr_nr_p_36_2&ds=v1%3AhR%2Bm7XA%2BZYTbgjyIianDZFM0%2FDJhPLPsLHRVjdtlXEQ
+                - heading "Deals & Discounts" [level=2] [ref=e1696]
+                - list "Deals & Discounts" [ref=e1697]:
+                  - listitem [ref=e1698]:
+                    - link "All Discounts" [ref=e1700] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_deal_type%3A26921226031&s=date-desc-rank&dc&qid=1775302093&rnid=26921223031&ref=sr_nr_p_n_deal_type_1&ds=v1%3ApoLhMW8c8%2BLmHKYVYZ3ShlqN3Q3VRfOt9zia%2FNtRn8Y
+                  - listitem [ref=e1701]:
+                    - link "Today's Deals" [ref=e1703] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_deal_type%3A26921224031&s=date-desc-rank&dc&qid=1775302093&rnid=26921223031&ref=sr_nr_p_n_deal_type_2&ds=v1%3A5qWs2I4Rf%2BFWzPvxiWOCAXz797mC8zm3BJvAb%2B5qW%2BY
+              - group "Customer Reviews" [ref=e1704]:
+                - heading "Customer Reviews" [level=2] [ref=e1705]
+                - list "Customer Reviews" [ref=e1706]:
+                  - listitem [ref=e1707]:
+                    - link "Apply the filter 4 Stars & Up to narrow results" [ref=e1710] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_72%3A1318476031&s=date-desc-rank&dc&qid=1775302093&rnid=1318475031&ref=sr_nr_p_72_1&ds=v1%3Athoew1e6wI1fnbLmF7KOOK5YV8424MGYU0P0DrIj1xU
+                      - generic [ref=e1712]: 4 Stars
+                      - text: "& Up"
+              - group "Storage Capacity" [ref=e1713]:
+                - heading "Storage Capacity" [level=2] [ref=e1714]
+                - generic "Storage Capacity" [ref=e1715]:
+                  - link "Clear" [ref=e1716] [cursor=pointer]:
+                    - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655&s=date-desc-rank&dc&qid=1775302093&ref=sr_ex_p_n_g-1003492455111_0&ds=v1%3AjYBj44uhxUZ5uvnk41rHwdYf7U21s4FV5eRHtOmJ5cI
+                    - text: Clear
+                - list "Storage Capacity" [ref=e1718]:
+                  - listitem [ref=e1719]:
+                    - link "Remove the filter 128 GB to expand results" [ref=e1721] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655&s=date-desc-rank&dc&qid=1775302093&rnid=44349045031&ref=sr_nr_p_n_g-1003492455111_1&ds=v1%3ApiNepZhDgiNtgApL7cpeir7ANmGJTLrjKXBZNL6%2FsRQ
+                      - checkbox [checked] [ref=e1724]
+                      - text: 128 GB
+              - group "RAM Size" [ref=e1726]:
+                - heading "RAM Size" [level=2] [ref=e1727]
+                - list "RAM Size" [ref=e1728]:
+                  - listitem [ref=e1729]:
+                    - link "Apply the filter 4 to 5.9 GB to narrow results" [ref=e1731] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1003495121111%3A44897296031&s=date-desc-rank&dc&qid=1775302093&rnid=44897277031&ref=sr_nr_p_n_g-1003495121111_1&ds=v1%3AGFDtgHq3xqRF1P1THBKAC8GLdVsvkvG5A7N7e5lpp6I
+                      - checkbox [ref=e1734]
+                      - text: 4 to 5.9 GB
+                  - listitem [ref=e1736]:
+                    - link "Apply the filter 6 to 7.9 GB to narrow results" [ref=e1738] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1003495121111%3A44897287031&s=date-desc-rank&dc&qid=1775302093&rnid=44897277031&ref=sr_nr_p_n_g-1003495121111_2&ds=v1%3AXpyCqyY4SYY7I1dPTU0v91O7DzecmFX%2FanaqzKuPuWY
+                      - checkbox [ref=e1741]
+                      - text: 6 to 7.9 GB
+                  - listitem [ref=e1743]:
+                    - link "Apply the filter 8 to 9.9 GB to narrow results" [ref=e1745] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1003495121111%3A44897288031&s=date-desc-rank&dc&qid=1775302093&rnid=44897277031&ref=sr_nr_p_n_g-1003495121111_3&ds=v1%3ASfta%2BF8jD749j6GDb0k8Zt36%2FiNUblYSwRxjaucSXLc
+                      - checkbox [ref=e1748]
+                      - text: 8 to 9.9 GB
+              - group "Battery Capacity" [ref=e1750]:
+                - heading "Battery Capacity" [level=2] [ref=e1751]
+                - list "Battery Capacity" [ref=e1752]:
+                  - listitem [ref=e1753]:
+                    - link "Apply the filter 5,000 to 5,999 mAh to narrow results" [ref=e1755] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-101015098008111%3A91805326031&s=date-desc-rank&dc&qid=1775302093&rnid=91805324031&ref=sr_nr_p_n_g-101015098008111_1&ds=v1%3AkjKJl3%2F61iC7fxCyrBbVojmrVPVDa%2BHk1IJfXeOZ%2FoA
+                      - checkbox [ref=e1758]
+                      - text: 5,000 to 5,999 mAh
+                  - listitem [ref=e1760]:
+                    - link "Apply the filter 6,000 mAh & Above to narrow results" [ref=e1762] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-101015098008111%3A92071917031&s=date-desc-rank&dc&qid=1775302093&rnid=91805324031&ref=sr_nr_p_n_g-101015098008111_2&ds=v1%3AdpIEMGRRAJg2B0iM6jafvKeGCHISuyuYh4SSQ7m4wqM
+                      - checkbox [ref=e1765]
+                      - text: 6,000 mAh & Above
+              - group "Cellular Technology" [ref=e1767]:
+                - heading "Cellular Technology" [level=2] [ref=e1768]
+                - list "Cellular Technology" [ref=e1769]:
+                  - listitem [ref=e1770]:
+                    - link "Apply the filter 5G to narrow results" [ref=e1772] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1003469290111%3A33962382031&s=date-desc-rank&dc&qid=1775302093&rnid=33962288031&ref=sr_nr_p_n_g-1003469290111_1&ds=v1%3AXROp3PZ%2BarxxztvYtzWXPsLsMbh8B2EeNw7zaCEh8Pk
+                      - checkbox [ref=e1775]
+                      - text: 5G
+              - group "Cell Phone Brands" [ref=e1777]:
+                - heading "Cell Phone Brands" [level=2] [ref=e1778]
+                - list "Cell Phone Brands" [ref=e1779]:
+                  - listitem [ref=e1780]:
+                    - link "Apply the filter Top Brands to narrow results" [ref=e1782] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_format_browse-bin%3A30678580031&s=date-desc-rank&dc&qid=1775302093&rnid=30678573031&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3A38%2FKqHHDP0mYcqVwLLtzqshBtigU7CtmqA490lbSPuo
+                      - checkbox [ref=e1785]
+                      - text: Top Brands
+              - group "Display Type" [ref=e1787]:
+                - heading "Display Type" [level=2] [ref=e1788]
+                - list "Display Type" [ref=e1789]:
+                  - listitem [ref=e1790]:
+                    - link "Apply the filter AMOLED to narrow results" [ref=e1792] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-101013595158111%3A66009619031&s=date-desc-rank&dc&qid=1775302093&rnid=66009617031&ref=sr_nr_p_n_g-101013595158111_1&ds=v1%3AJb3QerPDOnNol4feOz1%2Fsc%2FzO3VQRi%2FtVYxkn1MbPtQ
+                      - checkbox [ref=e1795]
+                      - text: AMOLED
+                  - listitem [ref=e1797]:
+                    - link "Apply the filter LCD to narrow results" [ref=e1799] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-101013595158111%3A66009618031&s=date-desc-rank&dc&qid=1775302093&rnid=66009617031&ref=sr_nr_p_n_g-101013595158111_2&ds=v1%3Aq40Hk9koVHe1ZraHg04BkykrQ8eNVDg0rmAG5tGqQaE
+                      - checkbox [ref=e1802]
+                      - text: LCD
+              - group "Processor Speed" [ref=e1804]:
+                - heading "Processor Speed" [level=2] [ref=e1805]
+                - list "Processor Speed" [ref=e1806]:
+                  - listitem [ref=e1807]:
+                    - link "Apply the filter 2 - 2.4 GHz to narrow results" [ref=e1809] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_feature_nine_browse-bin%3A8561126031&s=date-desc-rank&dc&qid=1775302093&rnid=8561123031&ref=sr_nr_p_n_feature_nine_browse-bin_1&ds=v1%3ADpk4j68m7TokuM8O3vo6C%2BR5R1Sh3lsw8YRRy%2FqJdLA
+                      - checkbox [ref=e1812]
+                      - text: 2 - 2.4 GHz
+              - group "Discount" [ref=e1814]:
+                - heading "Discount" [level=2] [ref=e1815]
+                - list "Discount" [ref=e1816]:
+                  - listitem [ref=e1817]:
+                    - link "10% Off or more" [ref=e1819] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_pct-off-with-tax%3A2665399031&s=date-desc-rank&dc&qid=1775302093&rnid=2665398031&ref=sr_nr_p_n_pct-off-with-tax_1&ds=v1%3AUiLYppPlph5476%2BGM3a4aQHQ3PkFalp4TvtvJ6SYwGI
+                  - listitem [ref=e1820]:
+                    - generic [ref=e1821]: 25% Off or more
+                  - listitem [ref=e1822]:
+                    - generic [ref=e1823]: 35% Off or more
+                  - listitem [ref=e1824]:
+                    - generic [ref=e1825]: 50% Off or more
+                  - listitem [ref=e1826]:
+                    - generic [ref=e1827]: 60% Off or more
+                  - listitem [ref=e1828]:
+                    - generic [ref=e1829]: 70% Off or more
+              - group "Item Condition" [ref=e1830]:
+                - heading "Item Condition" [level=2] [ref=e1831]
+                - list "Item Condition" [ref=e1832]:
+                  - listitem [ref=e1833]:
+                    - link "Apply the filter New to narrow results" [ref=e1835] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_condition-type%3A8609960031&s=date-desc-rank&dc&qid=1775302093&rnid=8609959031&ref=sr_nr_p_n_condition-type_1&ds=v1%3A5vWBU9mclOkVlazjafcO6h8s6rvjpSQmNXrNcN0A6m4
+                      - checkbox [ref=e1838]
+                      - text: New
+              - group "Screen Size" [ref=e1840]:
+                - heading "Screen Size" [level=2] [ref=e1841]
+                - list "Screen Size" [ref=e1842]:
+                  - listitem [ref=e1843]:
+                    - link "Apply the filter 15 to 17.9 cm to narrow results" [ref=e1845] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_feature_browse-bin%3A212266964031&s=date-desc-rank&dc&qid=1775302093&rnid=212266959031&ref=sr_nr_p_n_feature_browse-bin_1&ds=v1%3AZ5wt0wUk7jXLzSObpbSdEod9gOgMAPohMpYralhmP%2Bw
+                      - checkbox [ref=e1848]
+                      - text: 15 to 17.9 cm
+              - group "Mobile Phone Primary Camera Resolution" [ref=e1850]:
+                - heading "Mobile Phone Primary Camera Resolution" [level=2] [ref=e1851]
+                - list "Mobile Phone Primary Camera Resolution" [ref=e1852]:
+                  - listitem [ref=e1853]:
+                    - link "Apply the filter 32 MP & Above to narrow results" [ref=e1855] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_feature_fourteen_browse-bin%3A21329559031&s=date-desc-rank&dc&qid=1775302093&rnid=21345983031&ref=sr_nr_p_n_feature_fourteen_browse-bin_1&ds=v1%3A921diVHl8hBdtEDFGGGJoFdeyf1K%2BjQ%2BNIgz%2FdugDLw
+                      - checkbox [ref=e1858]
+                      - text: 32 MP & Above
+              - group "Camera Resolution" [ref=e1860]:
+                - heading "Camera Resolution" [level=2] [ref=e1861]
+                - list "Camera Resolution" [ref=e1862]:
+                  - listitem [ref=e1863]:
+                    - link "Apply the filter 20 MP & above to narrow results" [ref=e1865] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1004151207091%3A1898707031&s=date-desc-rank&dc&qid=1775302093&rnid=1898694031&ref=sr_nr_p_n_g-1004151207091_1&ds=v1%3AOk1ON91ePLWkQOlHPoNAhdTeCXS9BGthghb%2Fy8G8Zxc
+                      - checkbox [ref=e1868]
+                      - text: 20 MP & above
+              - group "Operating System" [ref=e1870]:
+                - heading "Operating System" [level=2] [ref=e1871]
+                - list "Operating System" [ref=e1872]:
+                  - listitem [ref=e1873]:
+                    - link "Apply the filter Android 12.0 to narrow results" [ref=e1875] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1003517064111%3A51258733031&s=date-desc-rank&dc&qid=1775302093&rnid=51258619031&ref=sr_nr_p_n_g-1003517064111_1&ds=v1%3AFqVVvBiN%2F5cgR0i3JYAIJwWeyDSsvXATBRxZrDJkPzw
+                      - checkbox [ref=e1878]
+                      - text: Android 12.0
+                  - listitem [ref=e1880]:
+                    - link "Apply the filter Android 14 to narrow results" [ref=e1882] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1003517064111%3A206818075031&s=date-desc-rank&dc&qid=1775302093&rnid=51258619031&ref=sr_nr_p_n_g-1003517064111_2&ds=v1%3AI3r2xfOkhqcm2OyRx3dJFTfPyveuGt6ldtwW3bFz9uY
+                      - checkbox [ref=e1885]
+                      - text: Android 14
+              - group "New Arrivals" [ref=e1887]:
+                - heading "New Arrivals" [level=2] [ref=e1888]
+                - list "New Arrivals" [ref=e1889]:
+                  - listitem [ref=e1890]:
+                    - link "Last 90 days" [ref=e1892] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_date_first_available_absolute%3A1318488031&s=date-desc-rank&dc&qid=1775302093&rnid=1318486031&ref=sr_nr_p_n_date_first_available_absolute_1&ds=v1%3AXC7jrdHNl9h9sS6wl61qB92Jww3mjjrLRMwb1CtKxQw
+              - group "SIM Card Slot Count" [ref=e1893]:
+                - heading "SIM Card Slot Count" [level=2] [ref=e1894]
+                - list "SIM Card Slot Count" [ref=e1895]:
+                  - listitem [ref=e1896]:
+                    - link "Apply the filter Dual SIM to narrow results" [ref=e1898] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1002989427111%3A27179459031&s=date-desc-rank&dc&qid=1775302093&rnid=27179439031&ref=sr_nr_p_n_g-1002989427111_1&ds=v1%3AaZPJwd5vD9ZC9EE%2Fu7crWa9gFK6kXNl54x5BIEssmaQ
+                      - checkbox [ref=e1901]
+                      - text: Dual SIM
+              - group "Connector Type" [ref=e1903]:
+                - heading "Connector Type" [level=2] [ref=e1904]
+                - list "Connector Type" [ref=e1905]:
+                  - listitem [ref=e1906]:
+                    - link "Apply the filter 3.5mm Jack to narrow results" [ref=e1908] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1002085485111%3A27403492031&s=date-desc-rank&dc&qid=1775302093&rnid=27403487031&ref=sr_nr_p_n_g-1002085485111_1&ds=v1%3AwRvzDaftMGBxFPBKeNc5EZzI8LHUmDa1Yli8C961%2F0w
+                      - checkbox [ref=e1911]
+                      - text: 3.5mm Jack
+                  - listitem [ref=e1913]:
+                    - link "Apply the filter USB Type C to narrow results" [ref=e1915] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1002085485111%3A27403491031&s=date-desc-rank&dc&qid=1775302093&rnid=27403487031&ref=sr_nr_p_n_g-1002085485111_2&ds=v1%3An5g5FwRwNjNa996vf%2FSZncpf6dJYOATcd%2BMB4wVkk5k
+                      - checkbox [ref=e1918]
+                      - text: USB Type C
+              - group "Front Camera Resolution" [ref=e1920]:
+                - heading "Front Camera Resolution" [level=2] [ref=e1921]
+                - list "Front Camera Resolution" [ref=e1922]:
+                  - listitem [ref=e1923]:
+                    - link "Apply the filter 7.0 to 9.9 MP to narrow results" [ref=e1925] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1003565058111%3A61505201031&s=date-desc-rank&dc&qid=1775302093&rnid=61505195031&ref=sr_nr_p_n_g-1003565058111_1&ds=v1%3A2uLV%2FbpYzADk8Qr%2By7VhgvuR3nqQJ9avgkL%2B4T8dPlQ
+                      - checkbox [ref=e1928]
+                      - text: 7.0 to 9.9 MP
+                  - listitem [ref=e1930]:
+                    - link "Apply the filter 13.0 MP & above to narrow results" [ref=e1932] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1003565058111%3A61505197031&s=date-desc-rank&dc&qid=1775302093&rnid=61505195031&ref=sr_nr_p_n_g-1003565058111_2&ds=v1%3ALHB1LHPlinRC4JXHLFEIX6Ydzl8Hz%2BzBsErePiomplY
+                      - checkbox [ref=e1935]
+                      - text: 13.0 MP & above
+              - group "Colour" [ref=e1937]:
+                - heading "Colour" [level=2] [ref=e1938]
+                - list "Colour" [ref=e1939]:
+                  - listitem [ref=e1940]:
+                    - generic:
+                      - link "Apply the filter Purple to narrow results":
+                        - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_size_two_browse-vebin%3A15564008031&s=date-desc-rank&dc&qid=1775302093&rnid=15563994031&ref=sr_nr_p_n_size_two_browse-vebin_1&ds=v1%3A2FMqWGw9ZSxGDWCswwjTcf9X0DS0w5%2B06XUiw%2BiY3yI
+                  - listitem [ref=e1942]:
+                    - generic:
+                      - link "Apply the filter Black to narrow results":
+                        - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_size_two_browse-vebin%3A15563995031&s=date-desc-rank&dc&qid=1775302093&rnid=15563994031&ref=sr_nr_p_n_size_two_browse-vebin_2&ds=v1%3AqW1SscBLVuutqOhiPa%2B%2B4fk4vbxc3HqVmtCHa%2BRE5v4
+                  - listitem [ref=e1944]:
+                    - generic:
+                      - link "Apply the filter Turquoise to narrow results":
+                        - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_size_two_browse-vebin%3A15564006031&s=date-desc-rank&dc&qid=1775302093&rnid=15563994031&ref=sr_nr_p_n_size_two_browse-vebin_3&ds=v1%3A5%2BvHD1hmDeUNtCZ%2FmgJn3wtWZqtAR3%2BR6h3ov50siME
+              - group "Video Capture Resolution" [ref=e1946]:
+                - heading "Video Capture Resolution" [level=2] [ref=e1947]
+                - list "Video Capture Resolution" [ref=e1948]:
+                  - listitem [ref=e1949]:
+                    - link "Apply the filter 1080p to narrow results" [ref=e1951] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1003305462111%3A28430295031&s=date-desc-rank&dc&qid=1775302093&rnid=28430291031&ref=sr_nr_p_n_g-1003305462111_1&ds=v1%3ArrGtLr2mLP4u9Q8SG6UGTmnRvxtUO43s4y%2FxZsOlCrA
+                      - checkbox [ref=e1954]
+                      - text: 1080p
+                  - listitem [ref=e1956]:
+                    - link "Apply the filter 4k to narrow results" [ref=e1958] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1003305462111%3A28430294031&s=date-desc-rank&dc&qid=1775302093&rnid=28430291031&ref=sr_nr_p_n_g-1003305462111_2&ds=v1%3A5Y6gXMUm8m20NAhsk9GG924dCJq9sLmSJ4V21x%2FPWRo
+                      - checkbox [ref=e1961]
+                      - text: 4k
+              - group "Battery Life" [ref=e1963]:
+                - heading "Battery Life" [level=2] [ref=e1964]
+                - list "Battery Life" [ref=e1965]:
+                  - listitem [ref=e1966]:
+                    - link "Apply the filter 7 to 12.9 h to narrow results" [ref=e1968] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1003486052111%3A42062131031&s=date-desc-rank&dc&qid=1775302093&rnid=42062008031&ref=sr_nr_p_n_g-1003486052111_1&ds=v1%3ASwjkEAXyW6RlID%2FcY3gaiswck1RY7Kxk7zxneMqtXHQ
+                      - checkbox [ref=e1971]
+                      - text: 7 to 12.9 h
+              - group "Pay On Delivery" [ref=e1973]:
+                - heading "Pay On Delivery" [level=2] [ref=e1974]
+                - list "Pay On Delivery" [ref=e1975]:
+                  - listitem [ref=e1976]:
+                    - link "Apply the filter Eligible for Pay On Delivery to narrow results" [ref=e1978] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_is_cod_eligible%3A4931671031&s=date-desc-rank&dc&qid=1775302093&rnid=4931670031&ref=sr_nr_p_n_is_cod_eligible_1&ds=v1%3AoDUTuUYhUdbdDjjcWehubjQw8wf%2BosYXIVUv72q%2FCJc
+                      - checkbox [ref=e1981]
+                      - text: Eligible for Pay On Delivery
+              - group "Security Feature" [ref=e1983]:
+                - heading "Security Feature" [level=2] [ref=e1984]
+                - list "Security Feature" [ref=e1985]:
+                  - listitem [ref=e1986]:
+                    - link "Apply the filter Fingerprint Recognition to narrow results" [ref=e1988] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1002085472111%3A27355812031&s=date-desc-rank&dc&qid=1775302093&rnid=27355796031&ref=sr_nr_p_n_g-1002085472111_1&ds=v1%3AI2%2FqJpiYm5F59h6a7jmmVHIr9tXw%2BISGiGtP6JJ%2FIVU
+                      - checkbox [ref=e1991]
+                      - text: Fingerprint Recognition
+              - group "Connectivity" [ref=e1993]:
+                - heading "Connectivity" [level=2] [ref=e1994]
+                - list "Connectivity" [ref=e1995]:
+                  - listitem [ref=e1996]:
+                    - link "Apply the filter Bluetooth to narrow results" [ref=e1998] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1002112230111%3A27363277031&s=date-desc-rank&dc&qid=1775302093&rnid=27363274031&ref=sr_nr_p_n_g-1002112230111_1&ds=v1%3AKfi0YdWsuR86arNPIvQTn%2BejDEin00NUkDi4fgOD5CY
+                      - checkbox [ref=e2001]
+                      - text: Bluetooth
+                  - listitem [ref=e2003]:
+                    - link "Apply the filter NFC to narrow results" [ref=e2005] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1002112230111%3A27363279031&s=date-desc-rank&dc&qid=1775302093&rnid=27363274031&ref=sr_nr_p_n_g-1002112230111_2&ds=v1%3AyYYYA1xz77swlIDDTxB2ZotMJHWytTTE6QgT%2BIheWzs
+                      - checkbox [ref=e2008]
+                      - text: NFC
+                  - listitem [ref=e2010]:
+                    - link "Apply the filter USB to narrow results" [ref=e2012] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1002112230111%3A27363276031&s=date-desc-rank&dc&qid=1775302093&rnid=27363274031&ref=sr_nr_p_n_g-1002112230111_3&ds=v1%3AWsXJ3tvwSzsxjMY8Eb2uPD%2BXqgywaH52U2x%2B3vDUlFQ
+                      - checkbox [ref=e2015]
+                      - text: USB
+                  - listitem [ref=e2017]:
+                    - link "Apply the filter Wi-Fi to narrow results" [ref=e2019] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1002112230111%3A27363278031&s=date-desc-rank&dc&qid=1775302093&rnid=27363274031&ref=sr_nr_p_n_g-1002112230111_4&ds=v1%3AnG4iTRl71g7p1AR5Rw3EdteqXwz%2F83eokvTUKoVkKQA
+                      - checkbox [ref=e2022]
+                      - text: Wi-Fi
+              - group "Display Resolution" [ref=e2024]:
+                - heading "Display Resolution" [level=2] [ref=e2025]
+                - list "Display Resolution" [ref=e2026]:
+                  - listitem [ref=e2027]:
+                    - link "Apply the filter 720 x 1600 to narrow results" [ref=e2029] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1002090229111%3A56611001031&s=date-desc-rank&dc&qid=1775302093&rnid=27345181031&ref=sr_nr_p_n_g-1002090229111_1&ds=v1%3AitPgL1S1U7mBATUIbWJCGcqSRSGrDm0P2%2FgUmSUMRzI
+                      - checkbox [ref=e2032]
+                      - text: 720 x 1600
+              - group "Rear Camera Photo Sensor Resolution" [ref=e2034]:
+                - heading "Rear Camera Photo Sensor Resolution" [level=2] [ref=e2035]
+                - list "Rear Camera Photo Sensor Resolution" [ref=e2036]:
+                  - listitem [ref=e2037]:
+                    - link "Apply the filter Up to 9.9 MP to narrow results" [ref=e2039] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1003477899111%3A42253779031&s=date-desc-rank&dc&qid=1775302093&rnid=42253749031&ref=sr_nr_p_n_g-1003477899111_1&ds=v1%3AMpqwtb%2Fsp0nkXqBJuUi9UvQaTVQ9ZLkNuwtUB6NRU08
+                      - checkbox [ref=e2042]
+                      - text: Up to 9.9 MP
+                  - listitem [ref=e2044]:
+                    - link "Apply the filter 16 MP & Above to narrow results" [ref=e2046] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1003477899111%3A42253778031&s=date-desc-rank&dc&qid=1775302093&rnid=42253749031&ref=sr_nr_p_n_g-1003477899111_2&ds=v1%3AClNxrU6rpaNA1FpcQYsMuMcJ18df2EynTXXXFSleJaI
+                      - checkbox [ref=e2049]
+                      - text: 16 MP & Above
+              - group "Weight" [ref=e2051]:
+                - heading "Weight" [level=2] [ref=e2052]
+                - list "Weight" [ref=e2053]:
+                  - listitem [ref=e2054]:
+                    - link "Apply the filter 142 to 197.9 g to narrow results" [ref=e2056] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1003491669111%3A42659588031&s=date-desc-rank&dc&qid=1775302093&rnid=42659587031&ref=sr_nr_p_n_g-1003491669111_1&ds=v1%3AaOF1D3lqK6cOz8B60ZC%2Bye21pgKC2%2FO%2FY7Ngs27dtsk
+                      - checkbox [ref=e2059]
+                      - text: 142 to 197.9 g
+                  - listitem [ref=e2061]:
+                    - link "Apply the filter 198 to 254.9 g to narrow results" [ref=e2063] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1003491669111%3A42659589031&s=date-desc-rank&dc&qid=1775302093&rnid=42659587031&ref=sr_nr_p_n_g-1003491669111_2&ds=v1%3AluukHxK8hAkP6zba8QrxhR8s%2FE%2BijhwvaFcZcAN477c
+                      - checkbox [ref=e2066]
+                      - text: 198 to 254.9 g
+              - group "Availability" [ref=e2068]:
+                - heading "Availability" [level=2] [ref=e2069]
+                - list "Availability" [ref=e2070]:
+                  - listitem [ref=e2071]:
+                    - link "Apply the filter Include Out of Stock to narrow results" [ref=e2073] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_availability%3A1318485031&s=date-desc-rank&dc&qid=1775302093&rnid=1318483031&ref=sr_nr_p_n_availability_2&ds=v1%3Aox5VhVpphtKY3S2driXzPjyotYJ4MqIxxBXSH3%2Bska8
+                      - checkbox [ref=e2076]
+                      - text: Include Out of Stock
+              - group "Included Components" [ref=e2078]:
+                - heading "Included Components" [level=2] [ref=e2079]
+                - list "Included Components" [ref=e2080]:
+                  - listitem [ref=e2081]:
+                    - link "Apply the filter Quick Start Guide to narrow results" [ref=e2083] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-101013594324111%3A213480632031&s=date-desc-rank&dc&qid=1775302093&rnid=66008593031&ref=sr_nr_p_n_g-101013594324111_1&ds=v1%3AxQ66Di6RD4cKVIHozLKq4sICN7XPQEvU2pT7SnnIYnU
+                      - checkbox [ref=e2086]
+                      - text: Quick Start Guide
+                  - listitem [ref=e2088]:
+                    - link "Apply the filter SIM Tray Ejector to narrow results" [ref=e2090] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-101013594324111%3A66008617031&s=date-desc-rank&dc&qid=1775302093&rnid=66008593031&ref=sr_nr_p_n_g-101013594324111_2&ds=v1%3AqN1PC%2B1jRgilYiej0LopExn%2F2820wpTKch3T%2Fzs1xpA
+                      - checkbox [ref=e2093]
+                      - text: SIM Tray Ejector
+              - group "Display Refresh Rate in Hertz" [ref=e2095]:
+                - heading "Display Refresh Rate in Hertz" [level=2] [ref=e2096]
+                - list "Display Refresh Rate in Hertz" [ref=e2097]:
+                  - listitem [ref=e2098]:
+                    - link "Apply the filter 120 to narrow results" [ref=e2100] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-101017397158111%3A214852071031&s=date-desc-rank&dc&qid=1775302093&rnid=214852064031&ref=sr_nr_p_n_g-101017397158111_1&ds=v1%3AUnAT8GYcthFk%2FpTkKkSJDVqioqNh%2BAjxL%2BjL74ZCvng
+                      - checkbox [ref=e2103]
+                      - text: "120"
+              - group "Supported Satellite Navigation System" [ref=e2105]:
+                - heading "Supported Satellite Navigation System" [level=2] [ref=e2106]
+                - list "Supported Satellite Navigation System" [ref=e2107]:
+                  - listitem [ref=e2108]:
+                    - link "Apply the filter GPS to narrow results" [ref=e2110] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-101015498432111%3A100424905031&s=date-desc-rank&dc&qid=1775302093&rnid=100424895031&ref=sr_nr_p_n_g-101015498432111_1&ds=v1%3AJYhmu%2BoAissOdwS1h3cEa226IHpW3d8U9QgFi8Ke6%2FM
+                      - checkbox [ref=e2113]
+                      - text: GPS
+                  - listitem [ref=e2115]:
+                    - link "Apply the filter BeiDou to narrow results" [ref=e2117] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-101015498432111%3A100424900031&s=date-desc-rank&dc&qid=1775302093&rnid=100424895031&ref=sr_nr_p_n_g-101015498432111_2&ds=v1%3A9x9yOQtsTesIan8dkL6C8G4c6fzMG33CKKZdXRy%2Fmzk
+                      - checkbox [ref=e2120]
+                      - text: BeiDou
+                  - listitem [ref=e2122]:
+                    - link "Apply the filter GLONASS to narrow results" [ref=e2124] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-101015498432111%3A100424903031&s=date-desc-rank&dc&qid=1775302093&rnid=100424895031&ref=sr_nr_p_n_g-101015498432111_3&ds=v1%3AmHSNMF5bMpiGKHlkB4ch7m3EQckTouoW8iGUK3V1i44
+                      - checkbox [ref=e2127]
+                      - text: GLONASS
+                  - listitem [ref=e2129]:
+                    - link "Apply the filter Galileo to narrow results" [ref=e2131] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-101015498432111%3A100424904031&s=date-desc-rank&dc&qid=1775302093&rnid=100424895031&ref=sr_nr_p_n_g-101015498432111_4&ds=v1%3AtRqu5W4bTZdPYr0Fldaju%2F0JWum4gfg%2BzfDWUiC9g3w
+                      - checkbox [ref=e2134]
+                      - text: Galileo
+              - group "Wireless Network Technology" [ref=e2136]:
+                - heading "Wireless Network Technology" [level=2] [ref=e2137]
+                - list "Wireless Network Technology" [ref=e2138]:
+                  - listitem [ref=e2139]:
+                    - link "Apply the filter GSM to narrow results" [ref=e2141] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-101015498571111%3A100436155031&s=date-desc-rank&dc&qid=1775302093&rnid=100436133031&ref=sr_nr_p_n_g-101015498571111_1&ds=v1%3Abt5GoC2HzZa%2BM1rZ1%2BiNY9nqFEQxZvWKT1GPXCkLy3w
+                      - checkbox [ref=e2144]
+                      - text: GSM
+                  - listitem [ref=e2146]:
+                    - link "Apply the filter LTE to narrow results" [ref=e2148] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-101015498571111%3A100436153031&s=date-desc-rank&dc&qid=1775302093&rnid=100436133031&ref=sr_nr_p_n_g-101015498571111_2&ds=v1%3AstJ1GbK7RSfLTSQX1jxtIm2drGKoie%2BFLxYOsrpFM24
+                      - checkbox [ref=e2151]
+                      - text: LTE
+                  - listitem [ref=e2153]:
+                    - link "Apply the filter Wi-Fi to narrow results" [ref=e2155] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-101015498571111%3A100436151031&s=date-desc-rank&dc&qid=1775302093&rnid=100436133031&ref=sr_nr_p_n_g-101015498571111_3&ds=v1%3Amyg2hFXuJJu3UvKNOU8wBvHmSa7J8Wppxq3PY4G02BE
+                      - checkbox [ref=e2158]
+                      - text: Wi-Fi
+              - group "Flash" [ref=e2160]:
+                - heading "Flash" [level=2] [ref=e2161]
+                - list "Flash" [ref=e2162]:
+                  - listitem [ref=e2163]:
+                    - link "Apply the filter LED to narrow results" [ref=e2165] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-101015500208111%3A100427321031&s=date-desc-rank&dc&qid=1775302093&rnid=100427311031&ref=sr_nr_p_n_g-101015500208111_1&ds=v1%3AlINub2jhjEiKThD%2FpyOGeQuY2NbLLZ1kHWOQjSezD9U
+                      - checkbox [ref=e2168]
+                      - text: LED
+              - group "Camera Modes" [ref=e2170]:
+                - heading "Camera Modes" [level=2] [ref=e2171]
+                - list "Camera Modes" [ref=e2172]:
+                  - listitem [ref=e2173]:
+                    - link "Apply the filter High Dynamic Range to narrow results" [ref=e2175] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1002252610111%3A27316767031&s=date-desc-rank&dc&qid=1775302093&rnid=27316761031&ref=sr_nr_p_n_g-1002252610111_1&ds=v1%3ABmxJIbGuonOoDi0gUk1PGnfLoDAF3f%2BPSuJH92L4%2BC4
+                      - checkbox [ref=e2178]
+                      - text: High Dynamic Range
+              - group "Aspect Ratio" [ref=e2180]:
+                - heading "Aspect Ratio" [level=2] [ref=e2181]
+                - list "Aspect Ratio" [ref=e2182]:
+                  - listitem [ref=e2183]:
+                    - link "Apply the filter 16:9 to narrow results" [ref=e2185] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-101015688486111%3A204879948031&s=date-desc-rank&dc&qid=1775302093&rnid=204879945031&ref=sr_nr_p_n_g-101015688486111_1&ds=v1%3AurTIHtZTg9VRJ8TiM7TvjZjPOnlTCLxIIisS7Rq87eA
+                      - checkbox [ref=e2188]
+                      - text: 16:9
+              - group "Battery Type" [ref=e2190]:
+                - heading "Battery Type" [level=2] [ref=e2191]
+                - list "Battery Type" [ref=e2192]:
+                  - listitem [ref=e2193]:
+                    - link "Apply the filter Lithium-Ion to narrow results" [ref=e2195] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-101015500034111%3A100427319031&s=date-desc-rank&dc&qid=1775302093&rnid=100427310031&ref=sr_nr_p_n_g-101015500034111_1&ds=v1%3Azff68IYQOUdtq6iV1%2BWlQ9X%2F80i4XXCTKHraeuoWaRU
+                      - checkbox [ref=e2198]
+                      - text: Lithium-Ion
+              - group "Sim Card Size" [ref=e2200]:
+                - heading "Sim Card Size" [level=2] [ref=e2201]
+                - list "Sim Card Size" [ref=e2202]:
+                  - listitem [ref=e2203]:
+                    - link "Apply the filter Nano to narrow results" [ref=e2205] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1002989370111%3A27179455031&s=date-desc-rank&dc&qid=1775302093&rnid=27179438031&ref=sr_nr_p_n_g-1002989370111_1&ds=v1%3AxCKOvkOUeTtcqXZFkqpeLKmGExyQ6dZHnHcz6d6WVds
+                      - checkbox [ref=e2208]
+                      - text: Nano
+              - group "GPS Navigation" [ref=e2210]:
+                - heading "GPS Navigation" [level=2] [ref=e2211]
+                - list "GPS Navigation" [ref=e2212]:
+                  - listitem [ref=e2213]:
+                    - link "Apply the filter True to narrow results" [ref=e2215] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-101015364874111%3A96329643031&s=date-desc-rank&dc&qid=1775302093&rnid=96329629031&ref=sr_nr_p_n_g-101015364874111_1&ds=v1%3ApNcRKl8Ow2myXhgV3IghyzPuZCR582vB0vjW%2Bsw7gSU
+                      - checkbox [ref=e2218]
+                      - text: "True"
+              - group "Input" [ref=e2220]:
+                - heading "Input" [level=2] [ref=e2221]
+                - list "Input" [ref=e2222]:
+                  - listitem [ref=e2223]:
+                    - link "Apply the filter Touchscreen to narrow results" [ref=e2225] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-1002097072111%3A27362061031&s=date-desc-rank&dc&qid=1775302093&rnid=27362059031&ref=sr_nr_p_n_g-1002097072111_1&ds=v1%3ACEWrBE0aIYqHhrlPdYjEe%2BCCmrInbpf%2BuXf96in4dIY
+                      - checkbox [ref=e2228]
+                      - text: Touchscreen
+              - group "Headphones Jack" [ref=e2230]:
+                - heading "Headphones Jack" [level=2] [ref=e2231]
+                - list "Headphones Jack" [ref=e2232]:
+                  - listitem [ref=e2233]:
+                    - link "Apply the filter 3.5 mm to narrow results" [ref=e2235] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_n_g-101015501406111%3A100427563031&s=date-desc-rank&dc&qid=1775302093&rnid=100427546031&ref=sr_nr_p_n_g-101015501406111_1&ds=v1%3A2eY7yKw6dS4p37ZysAEgbM%2BFqqao%2FNWlA4CN2dVO3Es
+                      - checkbox [ref=e2238]
+                      - text: 3.5 mm
+              - group "Seller" [ref=e2240]:
+                - heading "Seller" [level=2] [ref=e2241]
+                - list "Seller" [ref=e2242]:
+                  - listitem [ref=e2243]:
+                    - link "Apply the filter Clicktech Retail Private Ltd to narrow results" [ref=e2245] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_6%3AAJ6SIZC8YQDZX&s=date-desc-rank&dc&qid=1775302093&rnid=1318474031&ref=sr_nr_p_6_1&ds=v1%3A8BiTtAnaDFxRSQEhZhBgpuxlixUthAK0OLhZwBM5t3k
+                      - checkbox [ref=e2248]
+                      - text: Clicktech Retail Private Ltd
+                  - listitem [ref=e2250]:
+                    - link "Apply the filter Arihant E-comRetail to narrow results" [ref=e2252] [cursor=pointer]:
+                      - /url: /s?k=mobile+smartphones+under+30000&rh=n%3A22736673031%2Cp_123%3A46655%2Cp_n_g-1003492455111%3A81332994031%2Cp_6%3AA3I1HEYNZDDCV1&s=date-desc-rank&dc&qid=1775302093&rnid=1318474031&ref=sr_nr_p_6_2&ds=v1%3AdLZFtVoNaqVtRiwZZ46uNdA7d%2BrsCw4Pyr5y%2BC8skbU
+                      - checkbox [ref=e2255]
+                      - text: Arihant E-comRetail
+                  - listitem [ref=e2257]:
+                    - button "See more, Seller" [ref=e2260] [cursor=pointer]: See more
+            - generic [ref=e2265]:
+              - iframe [ref=e2266]:
+                - generic [ref=f17e3]:
+                  - generic [ref=f17e4]: Sponsored Ad. Product image. DR VAKU® 45W Samsung Fast Charger Type C PD GaN Travel 45 Watt Adapter for Samsung Galaxy S25 Ultra/S25/S24 Ultra/S24/S23/S23 Ultra/S22 Ultra/Z Fold6/Flip/Tab S10 Ultra/S9 Fe/A9 Plus/A8 997.98 Shop now
+                  - link "Sponsored Ad. Product image. DR VAKU® 45W Samsung Fast Charger Type C PD GaN Travel 45 Watt Adapter for Samsung Galaxy S25 Ultra/S25/S24 Ultra/S24/S23/S23 Ultra/S22 Ultra/Z Fold6/Flip/Tab S10 Ultra/S9 Fe/A9 Plus/A8 997.98 Shop now" [ref=f17e7] [cursor=pointer]:
+                    - /url: https://aax-eu-zaz.amazon.in/x/c/RETIK4qCStATN6FUIJrfIRcAAAGdWEArlgoAAAH_AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICBnrzx6/clv1c_ek-ggvHzKsTCTREF8-nZfiuumyA4I5YZlIiBCtWjpRajP_sVy-t--oy42aB42syHyl2d3qL1driQFEqIdW0BUaO136kj89l-84megdbz2I7VtFrxdSDpJWD8yuLR9XHTM0gSeG47huvC6D4mD8CWu5PbpnWCwk0_vwQMKSAmAb0EZXQ5IPSFCsaFuIs0P7ESo4aZPBfe1EPp1-L-tm7HwPr7pDTWlPbqUdnjW0Uh7YIfxtlMaO__TNohvar0jHOst7Un5VJC5o2xM6YEA_9fhEh0fYm4Yxmnj_jdjQ0e8EZT4CFZ987HN6eXuclKAv5sXosCutJtqNXpHb0FBaLuPI2DsycqpdXzC2lBt5ovVnsFW4DMZcZZzMFptZC2xYcIr5ssYpz7dRLshpQ71HwPbjVDNWmhW6lloJd1n0IzmrxcuFqryvFPC4qYOxeYUX0OSRRs-mMmvhZeX0vlQ2FqJehXpCUhdfHznzIFAVWV679SFbauAv0fMV8EB-HKwFEAQ5QpIuxNAk1jXzeiSeatFejR1G538AAydRmFyloyt50kNkadWcP8EAuumBhHrOYTIjIHTtfxYFmHfHpmz5ZFXgEyeuDNBoZQLecqYkUtyucen3TyJyaqLTQHrcSNovJBwgNNYRV_Ztj2MVfHueh4jq4Q0liQFx5uLpqzkCVgodUH8DErUltcWTnaT5VgIjHpohxMPcdSwOKzV0lIaRnUiwePUesvDiX799ENmjKLza1irAqme9R6C4aaHbGCWMwurtMug5GFT_n1VAWhxTX0IYnoDhOo_Xn9_aXIQcsktT7yx5Em3KEL-Gjcut9kZ5MotlfY_qfIy9xLNhlSCky3Dk7ebFUvXk-7aPz1ahhVx1FlvdeKEQCp-rNkDDtv2GQ1futBYq61GI-foNTro0rBRPOzUZGplnntPVfqghRwVzl2vzyH05CPAWTEa2dTD_fah7Cp5lAXUlno-IFw3QMwsA1829rPTrT3aPGnuD5BbplESTyUqKDF3tm-H0KyENGQbyiPDVwQeFpPcS90bzICVarVENQaPmUhtw8vSl_lUT4zOxIjSe-9OQi1-5lmtNzf6eSmYUDQiw5kuQ3o8U8QGWduoFx4U-vPwfENHg5e4oMGu2J_GK19OYY3YQ/http://www.amazon.in/dp/B0FKGQKYCY/ref=syn_sd_onsite_desktop_0?ie=UTF8&psc=1&pd_rd_plhdr=t&aref=fnrTOJ8EiJ
+                  - generic [ref=f17e8]:
+                    - generic [ref=f17e11]: Power Up Fast with 45W Supercharger
+                    - img "Product image" [ref=f17e15]
+              - button "Leave feedback on Sponsored advertisement" [ref=e2268] [cursor=pointer]:
+                - generic [ref=e2269]: Sponsored
+  - complementary "Your recently viewed items and featured recommendations" [ref=e2271]:
+    - generic [ref=e2279]:
+      - heading "See personalized recommendations" [level=2] [ref=e2280]
+      - link "Sign in" [ref=e2283] [cursor=pointer]:
+        - /url: https://www.amazon.in/ap/signin?openid.mode=checkid_setup&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fref%3Drhf_sign_in&openid.assoc_handle=inflex&openid.pape.max_auth_age=0
+      - generic [ref=e2284]:
+        - text: New customer?
+        - link "Start here." [ref=e2285] [cursor=pointer]:
+          - /url: https://www.amazon.in/ap/register?openid.mode=checkid_setup&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fref%3Drhf_sign_in&openid.assoc_handle=inflex
+  - generic [ref=e2286]:
+    - button "Back to top" [ref=e2287] [cursor=pointer]:
+      - generic [ref=e2288]: Back to top
+    - generic [ref=e2289]:
+      - generic [ref=e2290]:
+        - heading "Get to Know Us" [level=6] [ref=e2291]
+        - list [ref=e2292]:
+          - listitem [ref=e2293]:
+            - link "About Amazon" [ref=e2294] [cursor=pointer]:
+              - /url: https://www.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=e2295]:
+            - link "Careers" [ref=e2296] [cursor=pointer]:
+              - /url: https://amazon.jobs
+          - listitem [ref=e2297]:
+            - link "Press Releases" [ref=e2298] [cursor=pointer]:
+              - /url: https://press.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=e2299]:
+            - link "Amazon Science" [ref=e2300] [cursor=pointer]:
+              - /url: https://www.amazon.science
+      - generic [ref=e2302]:
+        - heading "Connect with Us" [level=6] [ref=e2303]
+        - list [ref=e2304]:
+          - listitem [ref=e2305]:
+            - link "Facebook" [ref=e2306] [cursor=pointer]:
+              - /url: https://www.facebook.com/AmazonIN
+          - listitem [ref=e2307]:
+            - link "Twitter" [ref=e2308] [cursor=pointer]:
+              - /url: https://x.com/AmazonIN
+          - listitem [ref=e2309]:
+            - link "Instagram" [ref=e2310] [cursor=pointer]:
+              - /url: https://www.instagram.com/amazondotin
+      - generic [ref=e2312]:
+        - heading "Make Money with Us" [level=6] [ref=e2313]
+        - list [ref=e2314]:
+          - listitem [ref=e2315]:
+            - link "Sell on Amazon" [ref=e2316] [cursor=pointer]:
+              - /url: /b/?node=2838698031&ld=AZINSOANavDesktopFooter_C&ref_=nav_footer_sell_C
+          - listitem [ref=e2317]:
+            - link "Sell under Amazon Accelerator" [ref=e2318] [cursor=pointer]:
+              - /url: https://accelerator.amazon.in/?ref_=map_1_b2b_GW_FT
+          - listitem [ref=e2319]:
+            - link "Protect and Build Your Brand" [ref=e2320] [cursor=pointer]:
+              - /url: https://brandservices.amazon.in/?ref=AOINABRLGNRFOOT&ld=AOINABRLGNRFOOT
+          - listitem [ref=e2321]:
+            - link "Amazon Global Selling" [ref=e2322] [cursor=pointer]:
+              - /url: https://sell.amazon.in/grow-your-business/amazon-global-selling.html?ld=AZIN_Footer_V1&ref=AZIN_Footer_V1
+          - listitem [ref=e2323]:
+            - link "Supply to Amazon" [ref=e2324] [cursor=pointer]:
+              - /url: https://supply.amazon.com/?ref_=footer_sta&lang=en-IN
+          - listitem [ref=e2325]:
+            - link "Become an Affiliate" [ref=e2326] [cursor=pointer]:
+              - /url: https://affiliate-program.amazon.in/?utm_campaign=assocshowcase&utm_medium=footer&utm_source=GW&ref_=footer_assoc
+          - listitem [ref=e2327]:
+            - link "Fulfilment by Amazon" [ref=e2328] [cursor=pointer]:
+              - /url: https://services.amazon.in/services/fulfilment-by-amazon/benefits.html/ref=az_footer_fba?ld=AWRGINFBAfooter
+          - listitem [ref=e2329]:
+            - link "Advertise Your Products" [ref=e2330] [cursor=pointer]:
+              - /url: https://advertising.amazon.in/?ref=Amz.in
+          - listitem [ref=e2331]:
+            - link "Amazon Pay on Merchants" [ref=e2332] [cursor=pointer]:
+              - /url: https://www.amazonpay.in/merchant
+      - generic [ref=e2334]:
+        - heading "Let Us Help You" [level=6] [ref=e2335]
+        - list [ref=e2336]:
+          - listitem [ref=e2337]:
+            - link "Your Account" [ref=e2338] [cursor=pointer]:
+              - /url: /gp/css/homepage.html?ref_=footer_ya
+          - listitem [ref=e2339]:
+            - link "Returns Centre" [ref=e2340] [cursor=pointer]:
+              - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+          - listitem [ref=e2341]:
+            - link "Recalls and Product Safety Alerts" [ref=e2342] [cursor=pointer]:
+              - /url: https://www.amazon.in/your-product-safety-alerts?ref_=footer_bsx_ypsa
+          - listitem [ref=e2343]:
+            - link "100% Purchase Protection" [ref=e2344] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=201083470&ref_=footer_swc
+          - listitem [ref=e2345]:
+            - link "Amazon App Download" [ref=e2346] [cursor=pointer]:
+              - /url: /gp/browse.html?node=6967393031&ref_=footer_mobapp
+          - listitem [ref=e2347]:
+            - link "Help" [ref=e2348] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=footer_gw_m_b_he
+    - generic [ref=e2350]:
+      - link "Amazon India Home" [ref=e2353] [cursor=pointer]:
+        - /url: /ref=footer_logo
+      - generic [ref=e2356]:
+        - generic [ref=e2357]:
+          - link "Choose a language for shopping. Current selection is English." [ref=e2358] [cursor=pointer]:
+            - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+            - generic [ref=e2360]: English
+          - button "Expand to Change Language or Country" [ref=e2361] [cursor=pointer]
+        - button "Choose a country/region for shopping. The current selection is India." [ref=e2362] [cursor=pointer]:
+          - generic [ref=e2364]: India
+    - generic "More on Amazon" [ref=e2365]:
+      - generic "More on Amazon" [ref=e2366]:
+        - list [ref=e2367]:
+          - listitem [ref=e2368]:
+            - link "AbeBooks Books, art & collectibles" [ref=e2369] [cursor=pointer]:
+              - /url: https://www.abebooks.com/
+              - heading "AbeBooks" [level=5] [ref=e2370]
+              - generic [ref=e2371]:
+                - text: Books, art
+                - text: "& collectibles"
+          - listitem [ref=e2372]
+          - listitem [ref=e2373]:
+            - link "Amazon Web Services Scalable Cloud Computing Services" [ref=e2374] [cursor=pointer]:
+              - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=IN_amazonfooter
+              - heading "Amazon Web Services" [level=5] [ref=e2375]
+              - generic [ref=e2376]:
+                - text: Scalable Cloud
+                - text: Computing Services
+          - listitem [ref=e2377]
+          - listitem [ref=e2378]:
+            - link "Audible Download Audio Books" [ref=e2379] [cursor=pointer]:
+              - /url: https://www.audible.in/
+              - heading "Audible" [level=5] [ref=e2380]
+              - generic [ref=e2381]:
+                - text: Download
+                - text: Audio Books
+          - listitem [ref=e2382]
+          - listitem [ref=e2383]:
+            - link "IMDb Movies, TV & Celebrities" [ref=e2384] [cursor=pointer]:
+              - /url: https://www.imdb.com/
+              - heading "IMDb" [level=5] [ref=e2385]
+              - generic [ref=e2386]:
+                - text: Movies, TV
+                - text: "& Celebrities"
+        - list [ref=e2387]:
+          - listitem [ref=e2388]:
+            - link "Shopbop Designer Fashion Brands" [ref=e2389] [cursor=pointer]:
+              - /url: https://www.shopbop.com/
+              - heading "Shopbop" [level=5] [ref=e2390]
+              - generic [ref=e2391]:
+                - text: Designer
+                - text: Fashion Brands
+          - listitem [ref=e2392]
+          - listitem [ref=e2393]:
+            - link "Amazon Business Everything For Your Business" [ref=e2394] [cursor=pointer]:
+              - /url: /business?ref=footer_aingw
+              - heading "Amazon Business" [level=5] [ref=e2395]
+              - generic [ref=e2396]:
+                - text: Everything For
+                - text: Your Business
+          - listitem [ref=e2397]
+          - listitem [ref=e2398]:
+            - link "Amazon Prime Music 100 million songs, ad-free Over 15 million podcast episodes" [ref=e2399] [cursor=pointer]:
+              - /url: /music/prime?ref=footer_apm
+              - heading "Amazon Prime Music" [level=5] [ref=e2400]
+              - generic [ref=e2401]:
+                - text: 100 million songs, ad-free
+                - text: Over 15 million podcast episodes
+          - listitem [ref=e2402]
+          - listitem [ref=e2403]
+    - generic [ref=e2404]:
+      - list [ref=e2405]:
+        - listitem [ref=e2406]:
+          - link "Conditions of Use & Sale" [ref=e2407] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=200545940&ref_=footer_cou
+        - listitem [ref=e2408]:
+          - link "Privacy Notice" [ref=e2409] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=200534380&ref_=footer_privacy
+        - listitem [ref=e2410]:
+          - link "Interest-Based Ads" [ref=e2411] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=202075050&ref_=footer_iba
+      - generic [ref=e2412]: © 1996-2026, Amazon.com, Inc. or its affiliates
+  - iframe [ref=e2414]:
+    - generic [ref=f15e2]:
+      - generic:
+        - table [ref=f15e3]:
+          - rowgroup [ref=f15e4]:
+            - row [ref=f15e5]:
+              - cell [ref=f15e6]:
+                - img [ref=f15e7]
+        - table [ref=f15e8]:
+          - rowgroup [ref=f15e9]:
+            - row [ref=f15e10]:
+              - cell [ref=f15e11]:
+                - generic [ref=f15e12]: D22
+                - table [ref=f15e13]:
+                  - rowgroup [ref=f15e14]:
+                    - row "Sorry, you don't have permission to visit this site." [ref=f15e15]:
+                      - cell "Sorry, you don't have permission to visit this site." [ref=f15e16]: Sorry, you don't have permission to visit this site.
+                    - row [ref=f15e18]:
+                      - cell [ref=f15e19]:
+                        - separator [ref=f15e20]
+                    - 'row "Access to these types of URLs is provided on business or project justification. PROHIBITED ACTIVITIES: Access, download, transmit or display offensive, sexually explicit, profane, racist, defamatory or unlawful content. Use groups, mailing lists, blogs and other forums on the internet to inappropriately disclose information about or discuss matters related to Cognizant or clients. Use high-bandwidth related applications such as streaming media, internet radio, etc. for non-business purposes." [ref=f15e21]':
+                      - 'cell "Access to these types of URLs is provided on business or project justification. PROHIBITED ACTIVITIES: Access, download, transmit or display offensive, sexually explicit, profane, racist, defamatory or unlawful content. Use groups, mailing lists, blogs and other forums on the internet to inappropriately disclose information about or discuss matters related to Cognizant or clients. Use high-bandwidth related applications such as streaming media, internet radio, etc. for non-business purposes." [ref=f15e22]':
+                        - generic [ref=f15e24]:
+                          - paragraph [ref=f15e25]: Access to these types of URLs is provided on business or project justification.
+                          - heading "PROHIBITED ACTIVITIES:" [level=2] [ref=f15e26]
+                          - list [ref=f15e27]:
+                            - listitem [ref=f15e28]: Access, download, transmit or display offensive, sexually explicit, profane, racist, defamatory or unlawful content.
+                            - listitem [ref=f15e29]: Use groups, mailing lists, blogs and other forums on the internet to inappropriately disclose information about or discuss matters related to Cognizant or clients.
+                            - listitem [ref=f15e30]: Use high-bandwidth related applications such as streaming media, internet radio, etc. for non-business purposes.
+                    - row "Not allowed to browse Advertising category" [ref=f15e31]:
+                      - cell "Not allowed to browse Advertising category" [ref=f15e32]
+                    - row "You tried to visit:https://aax-eu.amazon-adsystem.com/s/iu3?d=amazon.in&slot=navFooter&a2=01011f21845..." [ref=f15e33]:
+                      - cell "You tried to visit:https://aax-eu.amazon-adsystem.com/s/iu3?d=amazon.in&slot=navFooter&a2=01011f21845..." [ref=f15e34]:
+                        - text: "You tried to visit:"
+                        - link "https://aax-eu.amazon-adsystem.com/s/iu3?d=amazon.in&slot=navFooter&a2=01011f21845..." [ref=f15e36] [cursor=pointer]:
+                          - /url: https://aax-eu.amazon-adsystem.com/s/iu3?d=amazon.in&slot=navFooter&a2=01011f218455637c7b7efa9e75068b3dc8849e9cbaca35be021bcf7a62ba3172eed9&old_oo=0&ts=1775302079327&s=AcHAa-11mXBlHoOEfR2n8V3NsoxJL3vas0vjUoT_cN2l&gdpr_consent=&gdpr_consent_avl=&cb=1775302079327
+                    - row [ref=f15e37]:
+                      - cell [ref=f15e38]:
+                        - separator [ref=f15e39]
+                    - 'row "Security Exception If you believe you received this message in error, please click here to raise a security exception request by following ServiceNow Categories mentioned below. Category: Security Exception Service: CS_Corporate Security Service Offering: Unblock Specific URLs (Zscaler)." [ref=f15e40]':
+                      - 'cell "Security Exception If you believe you received this message in error, please click here to raise a security exception request by following ServiceNow Categories mentioned below. Category: Security Exception Service: CS_Corporate Security Service Offering: Unblock Specific URLs (Zscaler)." [ref=f15e41]':
+                        - 'link "Security Exception If you believe you received this message in error, please click here to raise a security exception request by following ServiceNow Categories mentioned below. Category: Security Exception Service: CS_Corporate Security Service Offering: Unblock Specific URLs (Zscaler)." [ref=f15e42] [cursor=pointer]':
+                          - /url: https://ctsccprod.service-now.com/ss?id=sc_cat_item&sys_id=7d3799fb97c95d104ce8b8d3f153afd8&sysparm_category=b6b879d71b23cd90826d42a6bc4bcb3d?url=https%3a%2f%2faax%2deu%2eamazon%2dadsystem%2ecom%2fs%2fiu3%3fd%3damazon%2ein%26slot%3dnavFooter%26a2%3d01011f218455637c7b7efa9e75068b3dc8849e9cbaca35be021bcf7a62ba3172eed9%26old%5foo%3d0%26ts%3d1775302079327%26s%3dAcHAa%2d11mXBlHoOEfR2n8V3NsoxJL3vas0vjUoT%5fcN2l%26gdpr%5fconsent%3d%26gdpr%5fconsent%5favl%3d%26cb%3d1775302079327&referer=https%3a%2f%2fwww%2eamazon%2ein%2f&reason=Not+allowed+to+browse+Advertising+category&reasoncode=CATEGORY_DENIED&timebound=1&action=deny&kind=&rule=Z8Jks03s1v42qrMRrD20WvHf7f2fFVH0R2Hnr0j&cat=Advertising&user=2479859@cognizant.com&locid=00000000&lang=en_US&zsq=Z8Jks03s1v42qrMRrD20WvHf7f2fFVH0R2Hnr0jzsq
+                          - generic [ref=f15e43]:
+                            - heading "Security Exception" [level=2] [ref=f15e44]
+                            - list [ref=f15e45]:
+                              - listitem [ref=f15e46]: If you believe you received this message in error, please click here to raise a security exception request by following ServiceNow Categories mentioned below.
+                              - listitem [ref=f15e47]: "Category: Security Exception"
+                              - listitem [ref=f15e48]: "Service: CS_Corporate Security"
+                              - listitem [ref=f15e49]: "Service Offering: Unblock Specific URLs (Zscaler)."
+                    - row "See our internet use policy." [ref=f15e50]:
+                      - cell "See our internet use policy." [ref=f15e51]:
+                        - link "See our internet use policy." [ref=f15e52] [cursor=pointer]:
+                          - /url: https://cognizantonline.sharepoint.com/:b:/r/sites/CorporateFunctions/Shared%20Documents/Legal%20Folder/Global%20Corporate%20Policies/Global%20Policies/aup-policy.pdf?csf=1&web=1&e=2sejbq
+                    - row "Need help? Contact our support team at noreply@cognizant.com" [ref=f15e53]:
+                      - cell "Need help? Contact our support team at noreply@cognizant.com" [ref=f15e54]:
+                        - text: Need help? Contact our support team at
+                        - link "noreply@cognizant.com" [ref=f15e55] [cursor=pointer]:
+                          - /url: mailto:noreply@cognizant.com
+                    - row
+```

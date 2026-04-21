@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","9450","Online Mobile Search","chromium","2026-04-06","failed","2026-04-06","","MiniProject.spec.ts","",""
+"","15020","Verify ShareLane Enter Page","chromium","2026-04-02","passed","2026-04-02","","sharelane.spec.ts","",""
+"","29878","Search, filter, add to cart and export product data","chromium","2026-04-04","failed","2026-04-04","Regression Test – Amazon Mobile Search @regression","mini_project\MiniProject.regression.spec.ts","",""
+"","17088","@regression Full E2E – registration to order confirmation","chromium","2026-04-04","passed","2026-04-04","ShareLane Application Tests","Sharelane\sharelane.spec.ts","",""
